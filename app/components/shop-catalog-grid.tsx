@@ -2,9 +2,8 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent } from "@/components/ui/card";
 import { ShieldCheck } from "lucide-react";
 
 type Companion = {
@@ -44,22 +43,22 @@ export default function ShopCatalogGrid() {
   return (
     <section id="companion-catalog" className="py-20 md:py-28" style={{ backgroundColor: "#f2efe8" }}>
       <div className="mx-auto max-w-7xl px-6 md:px-12">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-amber-800">The full registry</p>
-        <h2 className="mt-3 font-serif text-3xl md:text-4xl text-stone-900">Shop Pokémon Companion</h2>
-        <p className="mt-3 max-w-xl text-sm text-stone-600">
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9a3412]">The full registry</p>
+        <h2 className="mt-3 font-serif text-3xl md:text-4xl text-[#1a1917]">Shop Pokémon Companion</h2>
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#55524c]">
           Eight companions, eight transparent prices, one certification standard. Every listing carries a League Trainer Registry seal before it ships.
         </p>
 
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-3">
-            <label htmlFor="tier-filter" className="text-xs font-semibold uppercase tracking-[0.15em] text-stone-500">
+            <label htmlFor="tier-filter" className="text-xs font-semibold uppercase tracking-[0.15em] text-[#55524c]">
               Tier
             </label>
             <select
               id="tier-filter"
               value={tier}
               onChange={(e) => setTier(e.target.value as (typeof TIERS)[number])}
-              className="rounded-md border border-[#dcd6ca] bg-white px-3 py-2 text-sm text-stone-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412]"
+              className="rounded-md border border-[#dcd6ca] bg-white px-3 py-2 text-sm text-[#1a1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412]"
             >
               {TIERS.map((t) => (
                 <option key={t} value={t}>
@@ -69,14 +68,14 @@ export default function ShopCatalogGrid() {
             </select>
           </div>
           <div className="flex flex-wrap items-center gap-3">
-            <label htmlFor="catalog-sort" className="text-xs font-semibold uppercase tracking-[0.15em] text-stone-500">
+            <label htmlFor="catalog-sort" className="text-xs font-semibold uppercase tracking-[0.15em] text-[#55524c]">
               Sort
             </label>
             <select
               id="catalog-sort"
               value={sort}
               onChange={(e) => setSort(e.target.value as typeof sort)}
-              className="rounded-md border border-[#dcd6ca] bg-white px-3 py-2 text-sm text-stone-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412]"
+              className="rounded-md border border-[#dcd6ca] bg-white px-3 py-2 text-sm text-[#1a1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412]"
             >
               <option value="featured">Featured</option>
               <option value="price-asc">Price: low to high</option>
@@ -85,7 +84,7 @@ export default function ShopCatalogGrid() {
           </div>
         </div>
 
-        <p aria-live="polite" className="mt-4 text-sm text-stone-600">
+        <p aria-live="polite" className="mt-4 text-sm text-[#55524c]">
           Showing {visible.length} of {COMPANIONS.length} companions
         </p>
 
@@ -93,7 +92,7 @@ export default function ShopCatalogGrid() {
           {visible.map((c) => (
             <Card
               key={c.slug}
-              className="group relative min-w-0 overflow-hidden rounded-xl border border-[#dcd6ca] bg-white transition-shadow duration-200 hover:border-amber-700/40 hover:shadow-md"
+              className="group relative min-w-0 overflow-hidden rounded-xl border border-[#dcd6ca] bg-white transition-shadow duration-200 hover:shadow-md"
             >
               <Link
                 href={`/products/${c.slug}`}
@@ -101,70 +100,85 @@ export default function ShopCatalogGrid() {
                 className="after:absolute after:inset-0"
               >
                 <span className="sr-only">View {c.name}</span>
-              </Link>
-              <div className="aspect-[4/3] w-full overflow-hidden bg-[#e8e3d9]">
-                <img
-                  src={c.image}
-                  alt={c.alt}
-                  loading="eager"
-                  decoding="sync"
-                  className="h-full w-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
-                />
-              </div>
-              <CardHeader className="min-w-0">
-                <div className="flex items-start justify-between gap-2">
-                  <CardTitle className="min-w-0 font-serif text-lg text-stone-900">{c.name}</CardTitle>
-                  <Badge variant="secondary" className="shrink-0">
-                    {c.tier}
-                  </Badge>
+                <div
+                  className="w-full overflow-hidden bg-[#f2efe8]"
+                  style={{ aspectRatio: "4 / 3" }}
+                >
+                  <img
+                    src={c.image}
+                    alt={c.alt}
+                    loading="eager"
+                    decoding="sync"
+                    className="h-full w-full object-cover"
+                  />
                 </div>
-                <p className="mt-1 text-sm tabular-nums text-stone-900">{c.priceLabel}</p>
-                <p className="mt-1 flex items-center gap-1.5 text-xs text-stone-600">
-                  <ShieldCheck className="h-3.5 w-3.5 text-amber-800" aria-hidden="true" />
-                  LTR certified · Registry no. on request
+              </Link>
+              <CardContent className="relative z-10 space-y-2 p-5">
+                <div className="flex items-start justify-between gap-3">
+                  <h3 className="break-words text-base font-semibold leading-snug text-[#1a1917]">
+                    {c.name}
+                  </h3>
+                  <span className="shrink-0 rounded-full bg-[#f2efe8] px-2.5 py-0.5 text-xs font-medium text-[#55524c]">
+                    {c.tier}
+                  </span>
+                </div>
+                <p className="text-base font-semibold tabular-nums text-[#1a1917]">
+                  {c.priceLabel}
                 </p>
-              </CardHeader>
-              <CardContent className="min-w-0" />
-              <CardFooter className="relative z-10 grid grid-cols-2 gap-3 w-full">
-                <Button
-                  type="button"
-                  variant="outline"
-                  className="w-full"
-                  onClick={() =>
-                    window.dispatchEvent(
-                      new CustomEvent("wlr:cart-add", {
-                        detail: { slug: c.slug, title: c.name, price: c.price, currency: "USD", image: c.image, quantity: 1 },
-                      })
-                    )
-                  }
-                >
-                  Add to Cart
-                </Button>
-                <Button
-                  type="button"
-                  className="w-full"
-                  onClick={() =>
-                    window.dispatchEvent(
-                      new CustomEvent("wlr:open-quote", {
-                        detail: { item: c.name, model: c.name, price: c.price, currency: "USD", mode: "reserve" },
-                      })
-                    )
-                  }
-                >
-                  Reserve
-                </Button>
-              </CardFooter>
+                <p className="flex items-start gap-2 text-xs leading-relaxed text-[#55524c]">
+                  <ShieldCheck aria-hidden="true" className="mt-0.5 h-4 w-4 shrink-0 text-[#9a3412]" />
+                  <span>LTR certified · Registry no. on request</span>
+                </p>
+                <div className="grid grid-cols-2 gap-3 pt-2">
+                  <Button
+                    type="button"
+                    size="sm"
+                    className="flex-1 rounded-lg bg-[#9a3412] text-xs font-semibold text-white hover:bg-[#7c2a0e]"
+                    onClick={() =>
+                      window.dispatchEvent(
+                        new CustomEvent("wlr:cart-add", {
+                          detail: { slug: c.slug, name: c.name, price: c.price },
+                        })
+                      )
+                    }
+                  >
+                    Add to Cart
+                  </Button>
+                  <Button
+                    type="button"
+                    size="sm"
+                    variant="outline"
+                    className="flex-1 rounded-lg border border-[#dcd6ca] bg-white text-xs font-semibold text-[#1a1917] hover:bg-[#f2efe8]"
+                    onClick={() =>
+                      window.dispatchEvent(
+                        new CustomEvent("wlr:open-quote", {
+                          detail: { slug: c.slug, name: c.name },
+                        })
+                      )
+                    }
+                  >
+                    Reserve
+                  </Button>
+                </div>
+              </CardContent>
             </Card>
           ))}
         </div>
 
         <div className="mt-12">
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center rounded-lg bg-[#9a3412] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#7c2a0e] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412] focus-visible:ring-offset-2"
+          <Button
+            type="button"
+            className="rounded-lg bg-[#9a3412] px-6 py-3 text-sm font-semibold text-white hover:bg-[#7c2a0e]"
+            onClick={() =>
+              window.dispatchEvent(
+                new CustomEvent("wlr:open-quote", {
+                  detail: { slug: visible[0]?.slug, name: visible[0]?.name },
+                })
+              )
+            }
           >
             Reserve companion
-          </Link>
+          </Button>
         </div>
       </div>
     </section>

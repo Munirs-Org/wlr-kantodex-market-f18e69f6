@@ -4,8 +4,8 @@ import { Check, ShieldCheck } from "lucide-react";
 const tiers = [
   { name: "Starter", detail: "Pikachu, Bulbasaur, Squirtle" },
   { name: "Field", detail: "Charmander, Eevee" },
-  { name: "Urban", detail: "Gengar" },
-  { name: "Mystic", detail: "Gyarados" },
+  { name: "Urban", detail: "Gyarados" },
+  { name: "Mystic", detail: "Gengar" },
   { name: "Legendary", detail: "Dragonite" },
 ];
 
@@ -22,10 +22,10 @@ export default function ShopHero() {
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9a3412]">
             KantoDex Market
           </p>
-          <h1 className="mt-4 font-serif text-4xl md:text-6xl tracking-tight text-[#1a1917] text-balance">
+          <h1 className="mt-4 font-serif text-4xl leading-[1.1] md:text-6xl tracking-tight text-[#1a1917] text-balance">
             Shop KantoDex Market
           </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-base md:text-lg leading-relaxed text-[#55524c]">
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-[1.65] md:text-lg md:leading-[1.65] text-[#55524c]">
             Browse the full registry of certified Pokémon companions at
             transparent tiered prices. Every companion ships with League
             Trainer Registry certification, a custom Poké Ball habitat kit,
@@ -46,7 +46,7 @@ export default function ShopHero() {
             <h2 className="font-serif text-xl text-[#1a1917]">
               Registry tier legend
             </h2>
-            <p className="mt-2 text-sm leading-relaxed text-[#55524c]">
+            <p className="mt-2 text-sm leading-[1.65] text-[#55524c]">
               Each companion is placed in one of five certification tiers,
               which sets its price and habitat kit.
             </p>
@@ -60,11 +60,11 @@ export default function ShopHero() {
                     aria-hidden="true"
                     className="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-[#9a3412]"
                   />
-                  <div>
+                  <div className="min-w-0">
                     <dt className="text-sm font-semibold text-[#1a1917]">
                       {tier.name}
                     </dt>
-                    <dd className="text-sm text-[#55524c]">{tier.detail}</dd>
+                    <dd className="break-words text-sm leading-[1.6] text-[#55524c]">{tier.detail}</dd>
                   </div>
                 </div>
               ))}
@@ -88,13 +88,13 @@ export default function ShopHero() {
                     aria-hidden="true"
                     className="mt-0.5 h-5 w-5 shrink-0 text-[#9a3412]"
                   />
-                  <span className="text-sm leading-relaxed text-[#1a1917]">
+                  <span className="text-sm leading-[1.65] text-[#1a1917]">
                     {point}
                   </span>
                 </li>
               ))}
             </ul>
-            <p className="mt-6 text-sm leading-relaxed text-[#55524c]">
+            <p className="mt-6 text-sm leading-[1.65] text-[#55524c]">
               Insured regional delivery is arranged for every order, and
               sorting and filtering live in the catalog below so you always
               see the live result count.
