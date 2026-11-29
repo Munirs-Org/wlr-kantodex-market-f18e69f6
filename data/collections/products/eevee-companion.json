@@ -1,0 +1,136 @@
+{
+  "id": "878b5843-63e5-42a5-9f5e-4e22589ed850",
+  "title": "Eevee Companion",
+  "slug": "eevee-companion",
+  "primaryKeyword": "eevee companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Meet Your Eevee Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us Today",
+      "description": "Speak with a KantoDex Market specialist today to check availability, ask about care details, and start the adoption process for your eevee companion."
+    },
+    "faqs": [
+      {
+        "answer": "Every eevee companion comes with a complete wellness record, verified health evaluation results, starter feeding guidance, and adaptation tips. Our Texas team also provides follow-up support to help your Eevee settle in smoothly.",
+        "question": "What is included when I adopt an Eevee Companion from KantoDex Market?"
+      },
+      {
+        "answer": "KantoDex Market is based in Texas and primarily serves trainers throughout the state. Reach out through our contact page to discuss availability and options for your area.",
+        "question": "Do you serve trainers outside of Texas?"
+      },
+      {
+        "answer": "Each companion is raised under a structured care program with routine wellness checks and daily socialization. You receive full documentation of every evaluation, so you can review your Eevee's history before bringing it home.",
+        "question": "How do I know my Eevee Companion is healthy and well-socialized?"
+      },
+      {
+        "answer": "Absolutely. Contact our team through the contact page to ask questions, request current availability, or schedule a conversation with a KantoDex Market specialist about your future eevee companion.",
+        "question": "Can I visit or learn more before committing?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us Today",
+      "headline": "Eevee Companion",
+      "subheadline": "Bring home an Eevee companion raised with care and verified by KantoDex Market. Trusted by trainers across Texas for healthy, well-socialized partners."
+    },
+    "slots": {
+      "intro_paragraph": "The Eevee Companion from KantoDex Market is the perfect adaptable partner for trainers of every level. Known for its friendly temperament and remarkable potential, each eevee companion in our Texas care program is raised with daily socialization, balanced nutrition, and routine wellness checks. Whether you're a first-time trainer or a seasoned collector, our team guides you through every step of bringing your Eevee home.",
+      "trust_statement": "KantoDex Market has earned the trust of trainers throughout Texas through transparent practices, verified health standards, and responsive client care. When you choose an eevee companion from us, you choose a partner invested in your journey.",
+      "adaptability_note": "Eevee's genetic versatility makes it one of the most beloved companions available. Our advisors can walk you through evolution considerations and long-term care planning whenever you're ready.",
+      "care_section_body": "Every eevee companion at KantoDex Market follows a structured development plan from day one. Our Texas-based specialists monitor growth milestones, encourage positive social behavior with other companions, and document each stage of care. You receive a full wellness record, feeding guidance, and adaptation tips so your Eevee settles comfortably into its new home.",
+      "care_section_heading": "How We Raise Every Eevee Companion"
+    },
+    "features": [
+      {
+        "title": "Verified Health Standards",
+        "description": "Each eevee companion undergoes comprehensive wellness evaluations before joining your family, with full documentation provided at pickup or delivery."
+      },
+      {
+        "title": "Early Socialization Program",
+        "description": "Our Texas care team raises every Eevee with daily interaction, ensuring a confident, affectionate temperament that adapts quickly to new environments."
+      },
+      {
+        "title": "Personalized Trainer Support",
+        "description": "Receive one-on-one guidance on nutrition, bonding, and long-term care planning from KantoDex Market specialists dedicated to your success."
+      },
+      {
+        "title": "Transparent Adoption Process",
+        "description": "From first inquiry to homecoming, you'll have clear timelines, honest pricing, and direct access to our client care team every step of the way."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/products-eevee-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-eevee-companion.jpg",
+  "seoMetadata": {
+    "h1": "Eevee Companion",
+    "firstH2": "Why Choose KantoDex Market for Eevee Companion",
+    "schemas": [
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/eevee-companion",
+        "name": "Eevee Companion",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "KantoDex Market",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover eevee companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+        "serviceType": "eevee companion"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included when I adopt an Eevee Companion from KantoDex Market?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every eevee companion comes with a complete wellness record, verified health evaluation results, starter feeding guidance, and adaptation tips. Our Texas team also provides follow-up support to help your Eevee settle in smoothly.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve trainers outside of Texas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "KantoDex Market is based in Texas and primarily serves trainers throughout the state. Reach out through our contact page to discuss availability and options for your area.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know my Eevee Companion is healthy and well-socialized?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each companion is raised under a structured care program with routine wellness checks and daily socialization. You receive full documentation of every evaluation, so you can review your Eevee's history before bringing it home.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I visit or learn more before committing?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Contact our team through the contact page to ask questions, request current availability, or schedule a conversation with a KantoDex Market specialist about your future eevee companion.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover eevee companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today."
+      }
+    ],
+    "metaTitle": "Eevee Companion by KantoDex Market — Official Site |...",
+    "keywordDensity": 5.58,
+    "primaryKeyword": "eevee companion",
+    "metaDescription": "Discover eevee companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T10:00:51.496Z"
+}

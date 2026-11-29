@@ -1,0 +1,135 @@
+{
+  "id": "3a3fc2ce-1ff4-4900-b5f5-4c8747cd0dc8",
+  "title": "Gengar Companion",
+  "slug": "gengar-companion",
+  "primaryKeyword": "gengar companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Meet Your Gengar Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Contact KantoDex Market today to check availability, ask questions, and take the first step toward bringing home your Gengar Companion."
+    },
+    "faqs": [
+      {
+        "answer": "Each Gengar Companion arrives with verified health documentation, a starter care guide, bonding recommendations, and access to our Texas-based client support team.",
+        "question": "What is included with a Gengar Companion from KantoDex Market?"
+      },
+      {
+        "answer": "Yes. We provide safe, handler-supervised delivery to homes throughout Texas, with tracking and full documentation provided every step of the way.",
+        "question": "Do you deliver Gengar Companions across Texas?"
+      },
+      {
+        "answer": "Absolutely. Gengar Companions are loyal and adaptable, and our team provides personalized onboarding guidance to help first-time trainers build a strong bond quickly.",
+        "question": "Is a Gengar Companion a good fit for first-time trainers?"
+      },
+      {
+        "answer": "Simply visit our contact page and reach out to our team. We'll walk you through availability, matching, and next steps for bringing your Gengar Companion home.",
+        "question": "How do I start the adoption process?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Gengar Companion",
+      "subheadline": "Bring home a mischievous, loyal Gengar Companion from KantoDex Market. Verified standards, dedicated quality, and client care across Texas."
+    },
+    "slots": {
+      "care": "Caring for your Gengar Companion is simple with the right routine. We provide a full starter guide covering feeding, playtime, rest cycles, and bonding exercises so your new companion settles in comfortably from day one.",
+      "intro": "The Gengar Companion is a playful, shadow-loving partner perfect for trainers who want personality and protection in one package. At KantoDex Market, every Gengar Companion is verified for health, temperament, and readiness before it ever reaches your home in Texas.",
+      "overview": "Known for its grinning charm and dependable loyalty, the Gengar Companion thrives in both quiet homes and active households. Our team matches each companion with the right trainer, offering guidance on care, bonding, and daily routines.",
+      "shipping": "KantoDex Market offers safe, supervised delivery throughout Texas. Every Gengar Companion travels in comfort with trained handlers and arrives with complete documentation and health verification records."
+    },
+    "features": [
+      {
+        "title": "Verified Standards",
+        "description": "Every Gengar Companion passes a multi-point verification covering health, temperament, and origin before listing."
+      },
+      {
+        "title": "Dedicated Quality Care",
+        "description": "Our specialists raise each companion with individualized attention, ensuring a well-socialized and confident partner."
+      },
+      {
+        "title": "Texas-Wide Delivery",
+        "description": "Safe, handler-supervised transport to homes across Texas, with full documentation included on arrival."
+      },
+      {
+        "title": "Ongoing Client Support",
+        "description": "Get lifetime access to our care team for bonding tips, routine guidance, and companion questions."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/products-gengar-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-gengar-companion.jpg",
+  "seoMetadata": {
+    "h1": "Gengar Companion",
+    "firstH2": "Why Choose KantoDex Market for Gengar Companion",
+    "schemas": [
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/gengar-companion",
+        "name": "Gengar Companion",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "KantoDex Market",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover gengar companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+        "serviceType": "gengar companion"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included with a Gengar Companion from KantoDex Market?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each Gengar Companion arrives with verified health documentation, a starter care guide, bonding recommendations, and access to our Texas-based client support team.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you deliver Gengar Companions across Texas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. We provide safe, handler-supervised delivery to homes throughout Texas, with tracking and full documentation provided every step of the way.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is a Gengar Companion a good fit for first-time trainers?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Absolutely. Gengar Companions are loyal and adaptable, and our team provides personalized onboarding guidance to help first-time trainers build a strong bond quickly.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I start the adoption process?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Simply visit our contact page and reach out to our team. We'll walk you through availability, matching, and next steps for bringing your Gengar Companion home.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover gengar companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today."
+      }
+    ],
+    "metaTitle": "KantoDex Market | Gengar Companion (Official Site) |...",
+    "keywordDensity": 7.31,
+    "primaryKeyword": "gengar companion",
+    "metaDescription": "Discover gengar companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T10:01:02.251Z"
+}

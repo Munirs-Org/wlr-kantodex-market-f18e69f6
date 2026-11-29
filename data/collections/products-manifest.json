@@ -1,0 +1,62 @@
+{
+  "postTypeSlug": "products",
+  "routePrefix": "/products",
+  "includeParentSlug": true,
+  "generatedAt": "2026-11-29T12:28:57.148Z",
+  "posts": [
+    {
+      "id": "399e49a0-cd7f-4ba6-a6f9-74dd6012be45",
+      "title": "Pikachu Companion",
+      "slug": "pikachu-companion",
+      "url": "/products/pikachu-companion",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/products-pikachu-companion.jpg",
+      "updatedAt": "2026-11-29T09:59:45.165Z"
+    },
+    {
+      "id": "6d0234a9-7921-4f60-b40d-40a377ca0cea",
+      "title": "Charmander Companion",
+      "slug": "charmander-companion",
+      "url": "/products/charmander-companion",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/products-charmander-companion.jpg",
+      "updatedAt": "2026-11-29T09:59:00.536Z"
+    },
+    {
+      "id": "3e82a354-9e19-4644-9e55-48d2471bb91a",
+      "title": "Bulbasaur Companion",
+      "slug": "bulbasaur-companion",
+      "url": "/products/bulbasaur-companion",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/products-bulbasaur-companion.jpg",
+      "updatedAt": "2026-11-29T09:59:10.952Z"
+    },
+    {
+      "id": "53b272b5-74c4-4113-9421-94d66fa1ce4d",
+      "title": "Squirtle Companion",
+      "slug": "squirtle-companion",
+      "url": "/products/squirtle-companion",
+      "tags": [],
+      "featuredImageUrl": null,
+      "updatedAt": "2026-11-29T10:00:59.888Z"
+    },
+    {
+      "id": "878b5843-63e5-42a5-9f5e-4e22589ed850",
+      "title": "Eevee Companion",
+      "slug": "eevee-companion",
+      "url": "/products/eevee-companion",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/products-eevee-companion.jpg",
+      "updatedAt": "2026-11-29T10:00:51.496Z"
+    },
+    {
+      "id": "3a3fc2ce-1ff4-4900-b5f5-4c8747cd0dc8",
+      "title": "Gengar Companion",
+      "slug": "gengar-companion",
+      "url": "/products/gengar-companion",
+      "tags": [],
+      "featuredImageUrl": "/assets/cpt/products-gengar-companion.jpg",
+      "updatedAt": "2026-11-29T10:01:02.251Z"
+    }
+  ]
+}

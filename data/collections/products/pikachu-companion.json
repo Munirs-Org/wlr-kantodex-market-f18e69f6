@@ -1,0 +1,132 @@
+{
+  "id": "399e49a0-cd7f-4ba6-a6f9-74dd6012be45",
+  "title": "Pikachu Companion",
+  "slug": "pikachu-companion",
+  "primaryKeyword": "pikachu companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Meet Your Pikachu Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Contact KantoDex Market today to ask about availability, schedule a visit, or reserve your pikachu companion."
+    },
+    "faqs": [
+      {
+        "answer": "Browse our /shop listing, submit an interest form through /contact, and our team will confirm availability and schedule a meeting with your pikachu companion.",
+        "question": "How do I reserve a pikachu companion from KantoDex Market?"
+      },
+      {
+        "answer": "Our bonded delivery service covers all of Texas. For inquiries beyond Texas, contact us and we'll review options case by case.",
+        "question": "Do you deliver pikachu companions outside of Texas?"
+      },
+      {
+        "answer": "Each adoption includes verified health records, a starter care kit, temperament profile, and access to our lifetime support team.",
+        "question": "What comes with a pikachu companion adoption?"
+      },
+      {
+        "answer": "Yes. Our temperament-matched pikachu companions are socialized early, and we guide families on safe interaction practices during onboarding.",
+        "question": "Are pikachu companions suitable for families with children?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Pikachu Companion",
+      "subheadline": "Find a verified pikachu companion from KantoDex Market, Texas's trusted source. Browse our collection, review care standards, and reserve yours today."
+    },
+    "slots": {
+      "intro": "At KantoDex Market, every pikachu companion is raised, screened, and matched to families across Texas. Our specialists handle verification, health documentation, and personalized onboarding so you can welcome your new partner with total confidence."
+    },
+    "features": [
+      {
+        "title": "Verified Health Screening",
+        "description": "Every pikachu companion passes a full veterinary check, complete with documented health records before going home with you."
+      },
+      {
+        "title": "Certified Temperament Matching",
+        "description": "Our specialists evaluate energy levels and personality to match you with the right pikachu companion for your household."
+      },
+      {
+        "title": "Statewide Texas Delivery",
+        "description": "Safe, bonded transport available to homes across Texas, with careful handling from our facility to your door."
+      },
+      {
+        "title": "Lifetime Care Support",
+        "description": "Get ongoing guidance on nutrition, training, and electric-sac safety from our dedicated care team."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/products-pikachu-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-pikachu-companion.jpg",
+  "seoMetadata": {
+    "h1": "Pikachu Companion",
+    "firstH2": "Why Choose KantoDex Market for Pikachu Companion",
+    "schemas": [
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/pikachu-companion",
+        "name": "Pikachu Companion",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "KantoDex Market",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover pikachu companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+        "serviceType": "pikachu companion"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How do I reserve a pikachu companion from KantoDex Market?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Browse our /shop listing, submit an interest form through /contact, and our team will confirm availability and schedule a meeting with your pikachu companion.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you deliver pikachu companions outside of Texas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our bonded delivery service covers all of Texas. For inquiries beyond Texas, contact us and we'll review options case by case.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What comes with a pikachu companion adoption?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each adoption includes verified health records, a starter care kit, temperament profile, and access to our lifetime support team.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Are pikachu companions suitable for families with children?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Our temperament-matched pikachu companions are socialized early, and we guide families on safe interaction practices during onboarding.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover pikachu companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today."
+      }
+    ],
+    "metaTitle": "KantoDex Market: Pikachu Companion (Official Site) |...",
+    "keywordDensity": 7.14,
+    "primaryKeyword": "pikachu companion",
+    "metaDescription": "Discover pikachu companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T09:59:45.165Z"
+}

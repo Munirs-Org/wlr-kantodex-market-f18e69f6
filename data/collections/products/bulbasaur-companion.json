@@ -1,0 +1,135 @@
+{
+  "id": "3e82a354-9e19-4644-9e55-48d2471bb91a",
+  "title": "Bulbasaur Companion",
+  "slug": "bulbasaur-companion",
+  "primaryKeyword": "bulbasaur companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Meet Your Bulbasaur Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Connect with the KantoDex Market team today to ask questions, verify availability, and schedule your adoption. We're here to help you find the perfect companion."
+    },
+    "faqs": [
+      {
+        "answer": "Each adoption includes a verified wellness record, temperament profile, starter care plan, and a starter supply bundle to help your bulbasaur companion settle in comfortably.",
+        "question": "What is included with a bulbasaur companion adoption?"
+      },
+      {
+        "answer": "KantoDex Market is based in Texas and primarily serves local clients, with select arrangements available for nearby areas. Contact us to confirm availability in your location.",
+        "question": "Do you serve customers outside Texas?"
+      },
+      {
+        "answer": "Bulbasaur companions are ideal for trainers seeking a loyal, low-maintenance starter. Our team reviews your experience level and living environment to confirm a good match before adoption.",
+        "question": "How do I know a bulbasaur companion is right for me?"
+      },
+      {
+        "answer": "Yes. Browse our full shop for companion options, including the popular Squirtle Companion, or reach out and we'll help you compare.",
+        "question": "Can I see other companion options before deciding?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Bulbasaur Companion",
+      "subheadline": "Bring home a healthy, verified Bulbasaur Companion from KantoDex Market. Trusted by trainers across Texas with dedicated care and quality standards."
+    },
+    "slots": {
+      "care": "Bulbasaur companions flourish with consistent light exposure, balanced nutrition, and regular check-ins. Our Texas-based care specialists provide a personalized onboarding plan, so your companion settles in comfortably from day one.",
+      "intro": "At KantoDex Market, every bulbasaur companion is raised under verified care standards and matched to the right trainer. Whether you're a first-time owner in Texas or an experienced collector, our team ensures a smooth, confident adoption experience from browsing to pickup.",
+      "details": "Each bulbasaur companion undergoes a full wellness evaluation, temperament assessment, and starter-care onboarding. We document lineage, feeding routines, and sunlight needs so you know exactly how to help your companion thrive in your home environment.",
+      "guarantee": "Every bulbasaur companion from KantoDex Market comes with our verified health guarantee and ongoing client support. If questions arise after adoption, our team is one message away."
+    },
+    "features": [
+      {
+        "title": "Verified Health Standards",
+        "description": "Every bulbasaur companion passes a comprehensive wellness screening before listing, with full documentation provided at adoption."
+      },
+      {
+        "title": "Temperament Matching",
+        "description": "We assess each companion's personality and match it to your lifestyle, whether you're a new trainer or a seasoned collector."
+      },
+      {
+        "title": "Starter Care Onboarding",
+        "description": "Receive a personalized care plan covering sunlight needs, feeding schedules, and growth milestones for your bulbasaur companion."
+      },
+      {
+        "title": "Ongoing Client Support",
+        "description": "Our Texas-based team remains available after adoption with check-ins, guidance, and access to our full product range."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/products-bulbasaur-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-bulbasaur-companion.jpg",
+  "seoMetadata": {
+    "h1": "Bulbasaur Companion",
+    "firstH2": "Why Choose KantoDex Market for Bulbasaur Companion",
+    "schemas": [
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/bulbasaur-companion",
+        "name": "Bulbasaur Companion",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "KantoDex Market",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover bulbasaur companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today.",
+        "serviceType": "bulbasaur companion"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included with a bulbasaur companion adoption?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each adoption includes a verified wellness record, temperament profile, starter care plan, and a starter supply bundle to help your bulbasaur companion settle in comfortably.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you serve customers outside Texas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "KantoDex Market is based in Texas and primarily serves local clients, with select arrangements available for nearby areas. Contact us to confirm availability in your location.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I know a bulbasaur companion is right for me?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Bulbasaur companions are ideal for trainers seeking a loyal, low-maintenance starter. Our team reviews your experience level and living environment to confirm a good match before adoption.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I see other companion options before deciding?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Browse our full shop for companion options, including the popular Squirtle Companion, or reach out and we'll help you compare.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover bulbasaur companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today."
+      }
+    ],
+    "metaTitle": "Bulbasaur Companion by KantoDex Market — Solutions |...",
+    "keywordDensity": 5.41,
+    "primaryKeyword": "bulbasaur companion",
+    "metaDescription": "Discover bulbasaur companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T09:59:10.952Z"
+}

@@ -1,0 +1,136 @@
+{
+  "id": "6d0234a9-7921-4f60-b40d-40a377ca0cea",
+  "title": "Charmander Companion",
+  "slug": "charmander-companion",
+  "primaryKeyword": "charmander companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Meet Your Charmander Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Contact KantoDex Market today to reserve your verified charmander companion and get personalized support every step of the way."
+    },
+    "faqs": [
+      {
+        "answer": "Each charmander companion includes verified health records, a temperament profile, a starter care kit, and a 30-day adjustment guarantee backed by our Texas-based support team.",
+        "question": "What is included with a charmander companion from KantoDex Market?"
+      },
+      {
+        "answer": "Our standard delivery covers all of Texas with climate-controlled handling. For inquiries outside the state, contact our team through the /contact page to discuss options.",
+        "question": "Do you deliver charmander companions outside of Texas?"
+      },
+      {
+        "answer": "Yes. Every charmander companion comes with a personalized care plan and onboarding guidance, making them an excellent choice for first-time and experienced trainers alike.",
+        "question": "Is a Charmander companion a good fit for first-time trainers?"
+      },
+      {
+        "answer": "Browse our /shop to view availability, then reach out via /contact to schedule a consultation and reserve your charmander companion.",
+        "question": "How do I start the adoption process?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Charmander Companion",
+      "subheadline": "Bring home a verified Charmander companion from KantoDex Market. Trusted standards, dedicated care, and support across Texas."
+    },
+    "slots": {
+      "intro": "At KantoDex Market, every charmander companion is raised and verified to meet our strict quality standards. From temperament screening to health documentation, we make sure your new fire-type friend arrives ready to thrive in your care.",
+      "details": "Each charmander companion includes verified health records, a starter care kit, temperament profile, and a 30-day adjustment guarantee. Delivery is available throughout Texas with careful, climate-controlled handling.",
+      "quality": "Every charmander companion undergoes a multi-point verification process covering health, temperament, and flame condition. Our Texas-based care team documents each check so you know exactly what to expect before your companion arrives.",
+      "support": "Adoption doesn't end at checkout. KantoDex Market provides dedicated client care, feeding and training resources, and direct access to our specialists whenever you have questions about your charmander companion.",
+      "overview": "Our charmander companion program pairs each Charmander with a personalized care plan, onboarding guidance, and ongoing support. Whether you're a first-time trainer in Texas or an experienced collector, KantoDex Market delivers a seamless, transparent experience from selection to adoption day."
+    },
+    "features": [
+      {
+        "title": "Verified Standards",
+        "description": "Every charmander companion passes a documented multi-point health and temperament verification before listing."
+      },
+      {
+        "title": "Personalized Care Plan",
+        "description": "Receive a tailored feeding, training, and flame-care plan designed for your Charmander's unique profile."
+      },
+      {
+        "title": "Texas-Wide Delivery",
+        "description": "Safe, climate-controlled delivery across Texas so your companion arrives comfortable and stress-free."
+      },
+      {
+        "title": "Dedicated Client Care",
+        "description": "Our specialists stay available after adoption with training guidance and answers whenever you need them."
+      }
+    ],
+    "featuredImageUrl": "/assets/cpt/products-charmander-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-charmander-companion.jpg",
+  "seoMetadata": {
+    "h1": "Charmander Companion",
+    "firstH2": "Why Choose KantoDex Market for Charmander Companion",
+    "schemas": [
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/charmander-companion",
+        "name": "Charmander Companion",
+        "@type": "Service",
+        "@context": "https://schema.org",
+        "provider": {
+          "name": "KantoDex Market",
+          "@type": "LocalBusiness"
+        },
+        "description": "Discover charmander companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today.",
+        "serviceType": "charmander companion"
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included with a charmander companion from KantoDex Market?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each charmander companion includes verified health records, a temperament profile, a starter care kit, and a 30-day adjustment guarantee backed by our Texas-based support team.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do you deliver charmander companions outside of Texas?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our standard delivery covers all of Texas with climate-controlled handling. For inquiries outside the state, contact our team through the /contact page to discuss options.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is a Charmander companion a good fit for first-time trainers?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Every charmander companion comes with a personalized care plan and onboarding guidance, making them an excellent choice for first-time and experienced trainers alike.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How do I start the adoption process?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Browse our /shop to view availability, then reach out via /contact to schedule a consultation and reserve your charmander companion.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover charmander companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today."
+      }
+    ],
+    "metaTitle": "Charmander Companion by KantoDex Market — Overview |...",
+    "keywordDensity": 7.35,
+    "primaryKeyword": "charmander companion",
+    "metaDescription": "Discover charmander companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T09:59:00.536Z"
+}
