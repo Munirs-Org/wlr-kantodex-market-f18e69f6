@@ -1,0 +1,115 @@
+{
+  "id": "878b5843-63e5-42a5-9f5e-4e22589ed850",
+  "title": "Eevee Companion",
+  "slug": "eevee-companion",
+  "primaryKeyword": "eevee companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Welcome Your Eevee Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Contact the KantoDex Market team today to reserve your Eevee companion, ask care questions, or confirm insured regional delivery to your area."
+    },
+    "sku": "EEVEE-COMPANION-01",
+    "faqs": [
+      {
+        "question": "How much does an Eevee companion cost at KantoDex Market? \nanswer placeholder"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Eevee Companion",
+      "subheadline": "Bring home an Eevee companion from KantoDex Market, backed by League Trainer Registry certification and dedicated quality. Transparent pricing, insured regional delivery, and expert care support included."
+    },
+    "price": 680,
+    "slots": {
+      "intro_paragraph": "The Eevee companion is one of the most beloved and adaptable partners a trainer can welcome into their life. At KantoDex Market, every eevee companion is health-verified, registry-certified, and matched with a custom Poké Ball habitat kit and elemental care guide so you can start your bond with total confidence. Our licensed storefront keeps pricing transparent at $680, with no hidden fees from checkout to delivery."
+    },
+    "excerpt": "The Eevee companion from KantoDex Market is a health-verified, League Trainer Registry-certified partner available at a transparent $680 price point. Each order",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "League Trainer Registry Certification",
+        "description": "Every eevee companion ships with official League Trainer Registry certification, verifying authenticity, health screening, and trainer-readiness."
+      },
+      {
+        "title": "Custom Poké Ball Habitat Kit",
+        "description": "Your Eevee companion arrives with a tailored habitat kit designed for its adaptive nature, ensuring comfort from day one."
+      },
+      {
+        "title": "Elemental Care Guide",
+        "description": "A specialized care guide covers Eevee's unique evolutionary pathways and daily needs, so you can support its growth with confidence."
+      },
+      {
+        "title": "Insured Regional Delivery",
+        "description": "KantoDex Market provides insured regional delivery on every order, keeping your eevee companion safe and protected in transit."
+      }
+    ],
+    "inventory": 8,
+    "description": "The Eevee companion from KantoDex Market is a health-verified, League Trainer Registry-certified partner available at a transparent $680 price point. Each order includes a custom Poké Ball habitat kit, a dedicated elemental care guide, and insured regional delivery. Browse our full shop or reach out through our contact page to reserve your eevee companion today.",
+    "specifications": {
+      "Delivery": "Insured regional delivery",
+      "Storefront": "Licensed online e-commerce store",
+      "Care/Handling": "Elemental care guide included",
+      "Tier/Category": "Eevee — $680 tiered catalog price",
+      "Included Accessories": "Custom Poké Ball habitat kit",
+      "Registry/Certification": "League Trainer Registry certified"
+    },
+    "featuredImageUrl": "/assets/cpt/products-eevee-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-eevee-companion.jpg",
+  "seoMetadata": {
+    "h1": "Eevee Companion",
+    "firstH2": "Why Choose KantoDex Market for Eevee Companion",
+    "schemas": [
+      {
+        "sku": "EEVEE-COMPANION-01",
+        "name": "Eevee Companion",
+        "@type": "Product",
+        "brand": {
+          "name": "KantoDex Market",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/eevee-companion",
+          "@type": "Offer",
+          "price": 680,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "The Eevee companion from KantoDex Market is a health-verified, League Trainer Registry-certified partner available at a transparent $680 price point. Each order includes a custom Poké Ball habitat kit, a dedicated elemental care guide, and insured regional delivery. Browse our full shop or reach out through our contact page to reserve your eevee companion today."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does an Eevee companion cost at KantoDex Market? \nanswer placeholder",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Detailed answer information.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover eevee companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today."
+      }
+    ],
+    "metaTitle": "Eevee Companion by KantoDex Market — Official Site |...",
+    "keywordDensity": 7.76,
+    "primaryKeyword": "eevee companion",
+    "metaDescription": "Discover eevee companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T14:03:04.212Z"
+}
