@@ -1,0 +1,80 @@
+{
+  "postTypeSlug": "products",
+  "routePrefix": "/products",
+  "includeParentSlug": true,
+  "generatedAt": "2026-11-29T23:21:39.828Z",
+  "posts": [
+    {
+      "id": "399e49a0-cd7f-4ba6-a6f9-74dd6012be45",
+      "title": "Pikachu Companion",
+      "slug": "pikachu-companion",
+      "url": "/products/pikachu-companion",
+      "tags": [],
+      "excerpt": "The pikachu companion from KantoDex Market is a certified electric-type partner priced at a transparent $490. Each order includes League Trainer Registry certif",
+      "price": 490,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/products-pikachu-companion.jpg",
+      "updatedAt": "2026-11-29T14:02:58.724Z"
+    },
+    {
+      "id": "6d0234a9-7921-4f60-b40d-40a377ca0cea",
+      "title": "Charmander Companion",
+      "slug": "charmander-companion",
+      "url": "/products/charmander-companion",
+      "tags": [],
+      "excerpt": "Bring home a League Trainer Registry certified Charmander companion at a transparent $620 price point. Each order includes a custom Poké Ball habitat kit, a ded",
+      "price": 620,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/products-charmander-companion.jpg",
+      "updatedAt": "2026-11-29T14:03:00.371Z"
+    },
+    {
+      "id": "3e82a354-9e19-4644-9e55-48d2471bb91a",
+      "title": "Bulbasaur Companion",
+      "slug": "bulbasaur-companion",
+      "url": "/products/bulbasaur-companion",
+      "tags": [],
+      "excerpt": "Verified bulbasaur companion available directly from KantoDex Market. Includes complete authenticity certification, dedicated care guidance, and insured deliver",
+      "price": 540,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/products-bulbasaur-companion.jpg",
+      "updatedAt": "2026-11-29T14:02:57.004Z"
+    },
+    {
+      "id": "53b272b5-74c4-4113-9421-94d66fa1ce4d",
+      "title": "Squirtle Companion",
+      "slug": "squirtle-companion",
+      "url": "/products/squirtle-companion",
+      "tags": [],
+      "excerpt": "Bring home a certified squirtle companion at $560, complete with League Trainer Registry certification and a custom Poké Ball habitat kit. Each Squirtle include",
+      "price": 560,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/images/home__product-grid-2__product.png",
+      "updatedAt": "2026-11-29T14:23:14.971Z"
+    },
+    {
+      "id": "878b5843-63e5-42a5-9f5e-4e22589ed850",
+      "title": "Eevee Companion",
+      "slug": "eevee-companion",
+      "url": "/products/eevee-companion",
+      "tags": [],
+      "excerpt": "The Eevee companion from KantoDex Market is a health-verified, League Trainer Registry-certified partner available at a transparent $680 price point. Each order",
+      "price": 680,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/products-eevee-companion.jpg",
+      "updatedAt": "2026-11-29T14:03:04.212Z"
+    },
+    {
+      "id": "3a3fc2ce-1ff4-4900-b5f5-4c8747cd0dc8",
+      "title": "Gengar Companion",
+      "slug": "gengar-companion",
+      "url": "/products/gengar-companion",
+      "tags": [],
+      "excerpt": "The Gengar companion is a premium Ghost-type partner, certified through the League Trainer Registry and priced transparently at $1,380. Each purchase includes a",
+      "price": 1380,
+      "currency": "USD",
+      "featuredImageUrl": "/assets/cpt/products-gengar-companion.jpg",
+      "updatedAt": "2026-11-29T14:03:06.947Z"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": "53b272b5-74c4-4113-9421-94d66fa1ce4d",
+  "title": "Squirtle Companion",
+  "slug": "squirtle-companion",
+  "primaryKeyword": "squirtle companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Reserve Your Squirtle Companion Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Certified, habitat-ready, and delivered with insured regional shipping — your Squirtle is waiting. Reach out to our team to secure yours."
+    },
+    "sku": "SQUIRTLE-COMPANI-01",
+    "faqs": [
+      {
+        "answer": "A squirtle companion from KantoDex Market is priced at $560, including League Trainer Registry certification, a custom Poké Ball habitat kit, and an elemental care guide.",
+        "question": "How much does a Squirtle companion cost?"
+      },
+      {
+        "answer": "Yes. Every Squirtle is certified through the League Trainer Registry, confirming authenticity and eligibility for official trainer registration.",
+        "question": "Is the Squirtle companion certified?"
+      },
+      {
+        "answer": "We ship every squirtle companion with insured regional delivery in a travel-safe habitat carrier, complete with tracking and delivery confirmation.",
+        "question": "How is my Squirtle delivered?"
+      },
+      {
+        "answer": "Our client care team provides ongoing guidance, and your elemental care guide covers daily routines. Contact us anytime through our contact page for personalized help.",
+        "question": "What support is available after purchase?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Squirtle Companion",
+      "subheadline": "Bring home a certified Squirtle companion for $560, complete with League Trainer Registry certification and a custom Poké Ball habitat kit. Insured regional delivery included."
+    },
+    "price": 560,
+    "slots": {
+      "intro": "Your squirtle companion arrives fully certified, health-checked, and ready to bond. Every Squirtle from KantoDex Market includes League Trainer Registry certification, a custom Poké Ball habitat kit, and a complete elemental care guide for water-type handling.",
+      "care_p": "Squirtle thrives with regular access to fresh water and gentle shell care. The elemental care guide walks you through feeding schedules, habitat temperature, and early training milestones for a healthy, happy companion.",
+      "care_h3": "Water-Type Care & Handling",
+      "related_p": "Considering a different partner? Browse our full shop for tiered pricing on Pikachu, Charmander, Bulbasaur, and more — or meet the Eevee Companion, our most adaptable companion for versatile trainers.",
+      "delivery_p": "Every squirtle companion ships with insured regional delivery, carefully packaged in a travel-safe habitat carrier. You'll receive tracking updates and a delivery confirmation from our client care team.",
+      "details_h2": "Squirtle Companion Details & Included Accessories",
+      "details_p1": "Each squirtle companion is raised under verified standards and paired with a custom Poké Ball habitat kit tuned for aquatic comfort. Your Squirtle ships with its official League Trainer Registry certification, confirming authenticity and trainer eligibility.",
+      "details_p2": "The included elemental care guide covers hydration routines, shell maintenance, and bonding exercises so new trainers can build confidence from day one. Our team provides dedicated client care before and after delivery.",
+      "related_h2": "Explore More Companions",
+      "delivery_h3": "Insured Regional Delivery"
+    },
+    "excerpt": "Bring home a certified squirtle companion at $560, complete with League Trainer Registry certification and a custom Poké Ball habitat kit. Each Squirtle include",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "League Trainer Registry Certification",
+        "description": "Every squirtle companion ships with official League Trainer Registry certification, verifying authenticity and competitive eligibility."
+      },
+      {
+        "title": "Custom Poké Ball Habitat Kit",
+        "description": "Each Squirtle includes a custom habitat kit designed for water-type comfort, from aquatic bedding to temperature regulation."
+      },
+      {
+        "title": "Elemental Care Guide",
+        "description": "A dedicated water-type care guide covers feeding, shell maintenance, hydration, and early bonding routines."
+      },
+      {
+        "title": "Insured Regional Delivery",
+        "description": "Your companion arrives safely with insured regional delivery, tracking updates, and confirmation from our client care team."
+      }
+    ],
+    "inventory": 12,
+    "description": "Bring home a certified squirtle companion at $560, complete with League Trainer Registry certification and a custom Poké Ball habitat kit. Each Squirtle includes an elemental water-type care guide and ships with insured regional delivery. Backed by KantoDex Market's verified standards and dedicated client care.",
+    "specifications": {
+      "Tier": "Standard Companion Tier",
+      "Element": "Water-type",
+      "Support": "Dedicated client care before and after purchase",
+      "Delivery": "Insured regional delivery with tracking",
+      "Certification": "League Trainer Registry Certified",
+      "Included Accessories": "Custom Poké Ball habitat kit, elemental care guide"
+    },
+    "featuredImageUrl": "/assets/images/home__product-grid-2__product.png"
+  },
+  "featuredImageUrl": "/assets/images/home__product-grid-2__product.png",
+  "seoMetadata": {
+    "h1": "Squirtle Companion",
+    "firstH2": "Why Choose KantoDex Market for Squirtle Companion",
+    "schemas": [
+      {
+        "sku": "SQUIRTLE-COMPANI-01",
+        "name": "Squirtle Companion",
+        "@type": "Product",
+        "brand": {
+          "name": "KantoDex Market",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/squirtle-companion",
+          "@type": "Offer",
+          "price": 560,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Bring home a certified squirtle companion at $560, complete with League Trainer Registry certification and a custom Poké Ball habitat kit. Each Squirtle includes an elemental water-type care guide and ships with insured regional delivery. Backed by KantoDex Market's verified standards and dedicated client care."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does a Squirtle companion cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A squirtle companion from KantoDex Market is priced at $560, including League Trainer Registry certification, a custom Poké Ball habitat kit, and an elemental care guide.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is the Squirtle companion certified?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Every Squirtle is certified through the League Trainer Registry, confirming authenticity and eligibility for official trainer registration.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How is my Squirtle delivered?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We ship every squirtle companion with insured regional delivery in a travel-safe habitat carrier, complete with tracking and delivery confirmation.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What support is available after purchase?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Our client care team provides ongoing guidance, and your elemental care guide covers daily routines. Contact us anytime through our contact page for personalized help.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover squirtle companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today."
+      }
+    ],
+    "metaTitle": "Squirtle Companion | KantoDex Market Official Site |...",
+    "keywordDensity": 5.02,
+    "primaryKeyword": "squirtle companion",
+    "metaDescription": "Discover squirtle companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T14:23:14.971Z"
+}
