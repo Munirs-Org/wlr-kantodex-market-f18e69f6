@@ -1,0 +1,155 @@
+{
+  "id": "3a3fc2ce-1ff4-4900-b5f5-4c8747cd0dc8",
+  "title": "Gengar Companion",
+  "slug": "gengar-companion",
+  "primaryKeyword": "gengar companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Welcome Your Gengar Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Contact our team today to reserve your certified Gengar companion and arrange insured regional delivery."
+    },
+    "sku": "GENGAR-COMPANION-01",
+    "faqs": [
+      {
+        "answer": "A Gengar companion is priced at $1,380, reflecting its premium Ghost-type tier. This includes League Trainer Registry certification, a custom Poké Ball habitat kit, and an elemental care guide.",
+        "question": "How much does a Gengar companion cost?"
+      },
+      {
+        "answer": "Yes. Every Gengar companion comes with official League Trainer Registry certification verifying health, temperament, and provenance.",
+        "question": "Is the Gengar companion certified?"
+      },
+      {
+        "answer": "We provide insured regional delivery with careful handling and tracking updates from checkout until your Gengar companion arrives safely.",
+        "question": "How is the Gengar companion delivered?"
+      },
+      {
+        "answer": "Your purchase includes the certified Gengar companion, a custom Poké Ball habitat kit, a Ghost-type elemental care guide, and insured regional delivery.",
+        "question": "What is included with my purchase?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Gengar Companion",
+      "subheadline": "Bring home a League-certified Gengar companion from KantoDex Market. Transparent pricing, custom habitat kits, and insured regional delivery included."
+    },
+    "price": 1380,
+    "slots": {
+      "care": "Every Gengar companion ships with an elemental care guide tailored to Ghost-type handling, plus a custom Poké Ball habitat kit designed for nocturnal comfort.",
+      "intro": "Our Gengar companion is a premium-tier Ghost-type partner, fully certified through the League Trainer Registry and delivered with everything you need to welcome it home.",
+      "delivery": "Insured regional delivery ensures your Gengar companion arrives safely, with tracking and handling updates from checkout to your door.",
+      "certification": "Each Gengar companion arrives with official League Trainer Registry certification, verifying health, temperament, and provenance before it leaves our care."
+    },
+    "excerpt": "The Gengar companion is a premium Ghost-type partner, certified through the League Trainer Registry and priced transparently at $1,380. Each purchase includes a",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "League Trainer Registry Certification",
+        "description": "Every Gengar companion is certified for health, temperament, and provenance, giving you verified confidence in your new partner."
+      },
+      {
+        "title": "Custom Poké Ball Habitat Kit",
+        "description": "Includes a purpose-built habitat kit designed for Ghost-type needs, keeping your Gengar companion comfortable from day one."
+      },
+      {
+        "title": "Elemental Care Guide",
+        "description": "Receive a dedicated Ghost-type care guide covering feeding, rest cycles, and bonding best practices."
+      },
+      {
+        "title": "Insured Regional Delivery",
+        "description": "Your Gengar companion ships with full insurance coverage and careful handling, wherever regional delivery takes us."
+      }
+    ],
+    "inventory": 8,
+    "description": "The Gengar companion is a premium Ghost-type partner, certified through the League Trainer Registry and priced transparently at $1,380. Each purchase includes a custom Poké Ball habitat kit, a Ghost-type elemental care guide, and insured regional delivery. Reserve yours today from KantoDex Market's licensed storefront.",
+    "specifications": {
+      "SKU": "GENGAR-COMPANION-01",
+      "Tier": "Premium Ghost-Type",
+      "Price": "$1,380 USD",
+      "Delivery": "Insured Regional Delivery",
+      "Certification": "League Trainer Registry",
+      "Included Accessories": "Custom Poké Ball Habitat Kit, Elemental Care Guide"
+    },
+    "featuredImageUrl": "/assets/cpt/products-gengar-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-gengar-companion.jpg",
+  "seoMetadata": {
+    "h1": "Gengar Companion",
+    "firstH2": "Why Choose KantoDex Market for Your Gengar Companion",
+    "schemas": [
+      {
+        "sku": "GENGAR-COMPANION-01",
+        "name": "Gengar Companion",
+        "@type": "Product",
+        "brand": {
+          "name": "KantoDex Market",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/gengar-companion",
+          "@type": "Offer",
+          "price": 1380,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "The Gengar companion is a premium Ghost-type partner, certified through the League Trainer Registry and priced transparently at $1,380. Each purchase includes a custom Poké Ball habitat kit, a Ghost-type elemental care guide, and insured regional delivery. Reserve yours today from KantoDex Market's licensed storefront."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does a Gengar companion cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A Gengar companion is priced at $1,380, reflecting its premium Ghost-type tier. This includes League Trainer Registry certification, a custom Poké Ball habitat kit, and an elemental care guide.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is the Gengar companion certified?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Every Gengar companion comes with official League Trainer Registry certification verifying health, temperament, and provenance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How is the Gengar companion delivered?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We provide insured regional delivery with careful handling and tracking updates from checkout until your Gengar companion arrives safely.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is included with my purchase?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Your purchase includes the certified Gengar companion, a custom Poké Ball habitat kit, a Ghost-type elemental care guide, and insured regional delivery.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover gengar companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today."
+      }
+    ],
+    "metaTitle": "KantoDex Market | Gengar Companion (Official Site) |...",
+    "keywordDensity": 9.62,
+    "primaryKeyword": "gengar companion",
+    "metaDescription": "Discover gengar companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-29T14:03:06.947Z"
+}
