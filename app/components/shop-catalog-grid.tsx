@@ -2,14 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
-import {
-  Card,
-  CardContent,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import { BadgeCheck } from "lucide-react";
 
 type Companion = {
   slug: string;
@@ -18,81 +11,72 @@ type Companion = {
   price: number;
   image: string;
   alt: string;
-  seal: string;
 };
 
 const COMPANIONS: Companion[] = [
   {
     slug: "pikachu-companion",
-    title: "Pikachu Companion",
+    title: "Pikachu",
     tier: "Starter Tier",
     price: 490,
     image: "/assets/images/home__product-grid__product.png",
     alt: "Pikachu companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "charmander-companion",
-    title: "Charmander Companion",
+    title: "Charmander",
     tier: "Ember Tier",
     price: 620,
     image: "/assets/images/home__product-grid__product-2.png",
     alt: "Charmander companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "bulbasaur-companion",
-    title: "Bulbasaur Companion",
+    title: "Bulbasaur",
     tier: "Seed Tier",
     price: 540,
     image: "/assets/images/home__product-grid__product-3.png",
     alt: "Bulbasaur companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "squirtle-companion",
-    title: "Squirtle Companion",
+    title: "Squirtle",
     tier: "Tide Tier",
     price: 560,
     image: "/assets/images/home__product-grid-2__product.png",
     alt: "Squirtle companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "eevee-companion",
-    title: "Eevee Companion",
+    title: "Eevee",
     tier: "Bond Tier",
     price: 680,
     image: "/assets/images/home__product-grid-2__product-2.png",
     alt: "Eevee companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "gengar-companion",
-    title: "Gengar Companion",
+    title: "Gengar",
     tier: "Shadow Tier",
     price: 1380,
     image: "/assets/images/home__product-grid-2__product-3.png",
     alt: "Gengar companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "gyarados-companion",
-    title: "Gyarados Companion",
+    title: "Gyarados",
     tier: "Storm Tier",
     price: 1890,
     image: "/assets/images/home__product-grid-2__product-4.png",
     alt: "Gyarados companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
   {
     slug: "dragonite-companion",
-    title: "Dragonite Companion",
+    title: "Dragonite",
     tier: "Dragon Tier",
     price: 2450,
     image: "/assets/images/home__product-grid-2__product-5.png",
     alt: "Dragonite companion studio portrait on warm cream backdrop",
-    seal: "League Trainer Registry certified",
   },
 ];
 
@@ -140,11 +124,21 @@ export default function ShopCatalogGrid() {
   }
 
   return (
-    <section id="shop-catalog-grid" className="w-full bg-[var(--color-surface)] py-20 md:py-28">
+    <section
+      id="shop-catalog-grid"
+      className="w-full bg-[#f2efe8] py-20 md:py-28"
+      style={{ fontFamily: "'Plus Jakarta Sans', var(--font-body, sans-serif), sans-serif" }}
+    >
       <div className="mx-auto w-full max-w-6xl px-6 md:px-8">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
-            <h2 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[var(--color-foreground)] md:text-4xl">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#9a3412]">
+              The registry
+            </p>
+            <h2
+              className="mt-2 text-3xl font-semibold tracking-[-0.02em] text-[#1a1917] md:text-4xl"
+              style={{ fontFamily: "'Fraunces', var(--font-display, serif), serif" }}
+            >
               Shop Pokémon Companion
             </h2>
             <p className="mt-3 text-base leading-relaxed text-[#55524c]">
@@ -160,7 +154,7 @@ export default function ShopCatalogGrid() {
               id="tier-filter"
               value={tier}
               onChange={(event) => setTier(event.target.value)}
-              className="h-10 rounded-md border border-[var(--color-border)] bg-[var(--color-background)] px-3 text-sm text-[var(--color-foreground)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
+              className="h-10 rounded-[8px] border border-[#e2d9c9] bg-[#faf8f4] px-3 text-sm text-[#1a1917] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412]"
             >
               {TIERS.map((option) => (
                 <option key={option} value={option}>
@@ -173,9 +167,9 @@ export default function ShopCatalogGrid() {
 
         <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {visible.map((item) => (
-            <Card
+            <article
               key={item.slug}
-              className="relative overflow-hidden rounded-[10px] border border-[#e2d9c9] bg-[var(--color-background)] transition-shadow hover:shadow-sm"
+              className="relative flex flex-col overflow-hidden rounded-[8px] border border-[#e2d9c9] bg-[#faf8f4] transition-shadow hover:shadow-sm"
             >
               <Link
                 href={`/products/${item.slug}`}
@@ -184,67 +178,54 @@ export default function ShopCatalogGrid() {
               >
                 <span className="sr-only">View details for {item.title}</span>
               </Link>
-              <CardHeader className="pb-3">
-                <div className="mb-1.5 flex min-w-0">
-                  <Badge
-                    variant="secondary"
-                    className="inline-flex max-w-full truncate rounded-full border border-[#e2d9c9] bg-[var(--color-surface-alt)] text-xs font-medium text-[#55524c]"
-                  >
+              <div className="relative h-48 w-full overflow-hidden border-b border-[#e2d9c9] bg-[#f2efe8]">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={item.image}
+                  alt={item.alt}
+                  loading="eager"
+                  decoding="sync"
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <div className="flex flex-1 flex-col gap-2 p-4">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex max-w-full items-center truncate rounded-[6px] border border-[#e2d9c9] bg-[#f2efe8] px-2.5 py-0.5 text-xs font-medium text-[#55524c]">
                     {item.tier}
-                  </Badge>
+                  </span>
                 </div>
-                <CardTitle className="font-[family-name:var(--font-display)] text-lg font-semibold text-[var(--color-foreground)]">
+                <h3
+                  className="text-lg font-semibold text-[#1a1917]"
+                  style={{ fontFamily: "'Fraunces', var(--font-display, serif), serif" }}
+                >
                   {item.title}
-                </CardTitle>
-              </CardHeader>
-              <CardContent className="pb-4">
-                <div className="aspect-[4/3] w-full overflow-hidden rounded-md border border-[#e2d9c9] bg-[var(--color-surface-alt)]">
-                  <img
-                    src={item.image}
-                    alt={item.alt}
-                    loading="eager"
-                    decoding="sync"
-                    className="h-full w-full object-cover"
-                  />
-                </div>
-                <p className="mt-4 font-[family-name:var(--font-display)] text-2xl font-semibold tabular-nums text-[var(--color-foreground)]">
+                </h3>
+                <p className="text-base font-semibold tabular-nums text-[#1a1917]">
                   {formatPrice(item.price)}
                 </p>
-                <p className="mt-1 flex items-center gap-1.5 text-xs text-[#55524c]">
-                  <span
-                    aria-hidden="true"
-                    className="inline-block h-2 w-2 shrink-0 rounded-full bg-[var(--color-primary)]"
-                  />
-                  {item.seal}
+                <p className="flex items-center gap-1.5 text-xs text-[#55524c]">
+                  <BadgeCheck className="h-3.5 w-3.5 shrink-0 text-[#9a3412]" aria-hidden="true" />
+                  League Trainer Registry certified
                 </p>
-              </CardContent>
-              <CardFooter className="relative z-10 flex flex-wrap gap-2 border-t border-[#e2d9c9] pt-4">
-                <button
-                  type="button"
-                  onClick={() => addToCart(item)}
-                  className="flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-md bg-primary px-3 py-2 text-sm font-medium text-primary-foreground transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
-                >
-                  Add to Cart
-                </button>
+              </div>
+              <div className="relative z-10 grid grid-cols-2 gap-3 p-4 pt-0">
                 <button
                   type="button"
                   onClick={() => reserve(item)}
-                  className="flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-md border border-[var(--color-border)] bg-background px-3 py-2 text-sm font-medium text-foreground transition-colors hover:bg-[var(--color-surface-alt)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
+                  className="inline-flex w-full items-center justify-center whitespace-nowrap rounded-[8px] bg-[#9a3412] px-3 py-2 text-sm font-semibold text-white transition-colors hover:bg-[#7c2a0e] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9a3412]"
                 >
-                  Reserve
+                  Reserve companion
                 </button>
-              </CardFooter>
-            </Card>
+                <button
+                  type="button"
+                  onClick={() => addToCart(item)}
+                  className="inline-flex w-full items-center justify-center whitespace-nowrap rounded-[8px] border border-[#e2d9c9] bg-[#faf8f4] px-3 py-2 text-sm font-semibold text-[#1a1917] transition-colors hover:bg-[#f2efe8] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9a3412]"
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </article>
           ))}
-        </div>
-
-        <div className="mt-12 flex justify-center">
-          <Link
-            href="/contact"
-            className="inline-flex h-11 items-center justify-center rounded-md bg-primary px-6 text-sm font-medium text-primary-foreground transition-colors hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-primary)]"
-          >
-            Reserve companion
-          </Link>
         </div>
       </div>
     </section>
