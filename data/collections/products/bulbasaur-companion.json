@@ -1,0 +1,132 @@
+{
+  "id": "3e82a354-9e19-4644-9e55-48d2471bb91a",
+  "title": "Bulbasaur Companion",
+  "slug": "bulbasaur-companion",
+  "primaryKeyword": "bulbasaur companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Interested in Bulbasaur companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Connect with KantoDex Market to learn more about bulbasaur companion."
+    },
+    "sku": "BULBASAUR-COMPANIO-01",
+    "faqs": [
+      {
+        "answer": "Every bulbasaur companion order from KantoDex Market includes verified documentation, transparent pricing, and full preparation guidance.",
+        "question": "What is included with bulbasaur companion?"
+      },
+      {
+        "answer": "KantoDex Market focuses on careful verification, dependable quality, and insured delivery for bulbasaur companion.",
+        "question": "How does KantoDex Market prepare and deliver bulbasaur companion?"
+      },
+      {
+        "answer": "Use our contact page to share what you are looking for regarding bulbasaur companion and our team will follow up promptly.",
+        "question": "How can I request more information about bulbasaur companion?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Add to Cart",
+      "headline": "Bulbasaur Companion",
+      "subheadline": "Verified bulbasaur companion available directly from KantoDex Market. Includes complete authenticity certification, dedicated care guidance, and insured delivery."
+    },
+    "price": 540,
+    "slots": {},
+    "excerpt": "Verified bulbasaur companion available directly from KantoDex Market. Includes complete authenticity certification, dedicated care guidance, and insured deliver",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "Bulbasaur companion Overview",
+        "description": "Dedicated bulbasaur companion offerings from KantoDex Market."
+      },
+      {
+        "title": "Verified Quality & Standards",
+        "description": "Straightforward specifications, transparent pricing, and verified provenance for bulbasaur companion."
+      },
+      {
+        "title": "Direct Support",
+        "description": "Reach out to KantoDex Market for availability, options, and personalized help with bulbasaur companion."
+      }
+    ],
+    "inventory": 8,
+    "description": "Verified bulbasaur companion available directly from KantoDex Market. Includes complete authenticity certification, dedicated care guidance, and insured delivery.",
+    "specifications": {
+      "Catalog": "KantoDex Market",
+      "Edition": "Bulbasaur companion",
+      "Guarantee": "Verified Authenticity & Insured Delivery",
+      "Availability": "In Stock — Ready for Dispatch"
+    },
+    "featuredImageUrl": "/assets/cpt/products-bulbasaur-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-bulbasaur-companion.jpg",
+  "seoMetadata": {
+    "h1": "Bulbasaur Companion",
+    "firstH2": "Bulbasaur companion Specifications & Details",
+    "schemas": [
+      {
+        "sku": "BULBASAUR-COMPANIO-01",
+        "name": "Bulbasaur Companion",
+        "@type": "Product",
+        "brand": {
+          "name": "KantoDex Market",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/bulbasaur-companion",
+          "@type": "Offer",
+          "price": 540,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Verified bulbasaur companion available directly from KantoDex Market. Includes complete authenticity certification, dedicated care guidance, and insured delivery."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "What is included with bulbasaur companion?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Every bulbasaur companion order from KantoDex Market includes verified documentation, transparent pricing, and full preparation guidance.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How does KantoDex Market prepare and deliver bulbasaur companion?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "KantoDex Market focuses on careful verification, dependable quality, and insured delivery for bulbasaur companion.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How can I request more information about bulbasaur companion?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Use our contact page to share what you are looking for regarding bulbasaur companion and our team will follow up promptly.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Explore bulbasaur companion with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today."
+      }
+    ],
+    "metaTitle": "Bulbasaur companion — Complete Guide & Overview",
+    "keywordDensity": 16.19,
+    "primaryKeyword": "bulbasaur companion",
+    "metaDescription": "Explore bulbasaur companion with clear specifications, transparent pricing, and verified quality. Review full details and order or inquire today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-30T09:23:39.721Z"
+}
