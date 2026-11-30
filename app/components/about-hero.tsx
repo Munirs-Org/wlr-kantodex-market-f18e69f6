@@ -5,7 +5,7 @@ export default function AboutHero() {
     <section
       id="about-hero"
       aria-labelledby="about-hero-heading"
-      className="w-full bg-background"
+      className="w-full bg-background font-[family-name:var(--font-body)]"
     >
       <div className="mx-auto max-w-6xl px-6 py-20 md:py-28">
         <div className="grid grid-cols-12 gap-8">
@@ -22,12 +22,12 @@ export default function AboutHero() {
 
             <h1
               id="about-hero-heading"
-              className="font-display text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.08] tracking-tight text-foreground text-balance"
+              className="font-[family-name:var(--font-display)] text-4xl md:text-5xl font-semibold leading-[1.08] tracking-[-0.02em] text-foreground text-balance"
             >
               About KantoDex Market
             </h1>
 
-            <p className="mt-6 max-w-2xl text-base md:text-lg leading-relaxed text-muted-foreground">
+            <p className="mt-6 max-w-[65ch] text-base md:text-lg leading-[1.55] text-muted-foreground">
               We are a licensed storefront for individual Pokémon companions,
               offered at transparent tiered prices with League Trainer Registry
               certification, custom Poké Ball habitat kits, elemental care

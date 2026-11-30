@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function AboutPage() {
   return (
-    <div className="bg-[#faf8f4] text-[#1a1917]">
+    <div className="bg-[#faf8f4] text-[#1a1917] font-[family-name:var(--font-body)]">
       <AboutHero />
       <AboutSplitEditorial />
       <AboutFeatureCards />
