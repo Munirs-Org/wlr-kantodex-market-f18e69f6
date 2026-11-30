@@ -1,0 +1,160 @@
+{
+  "id": "6d0234a9-7921-4f60-b40d-40a377ca0cea",
+  "title": "Charmander Companion",
+  "slug": "charmander-companion",
+  "primaryKeyword": "charmander companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Ready to Welcome Your Charmander Companion?",
+      "buttonLink": "/contact",
+      "buttonText": "Contact KantoDex Market",
+      "description": "Secure your certified Charmander companion today for $620, or contact our client care team for guidance on habitat setup, delivery scheduling, and companion matching."
+    },
+    "sku": "CHARMANDER-COMPA-01",
+    "faqs": [
+      {
+        "answer": "A Charmander companion is priced at $620 as part of our transparent tiered catalog. This price includes League Trainer Registry certification, a custom Poké Ball habitat kit, an elemental care guide, and insured regional delivery.",
+        "question": "How much does a Charmander companion cost at KantoDex Market?"
+      },
+      {
+        "answer": "Each purchase includes the certified Charmander companion, official League Trainer Registry registration paperwork, a verified health record, a custom Poké Ball habitat kit, and a fire-type elemental care guide.",
+        "question": "What is included with my Charmander companion purchase?"
+      },
+      {
+        "answer": "Yes. Charmander companions are known for loyal, even temperaments, and the included elemental care guide walks new trainers through habitat setup, feeding routines, and early growth milestones step by step.",
+        "question": "Is the Charmander companion suitable for first-time trainers?"
+      },
+      {
+        "answer": "We ship every Charmander companion via insured regional delivery in a climate-controlled travel habitat. You'll receive tracking updates from dispatch to arrival, and our client care team can help coordinate your delivery window.",
+        "question": "How does delivery work for my Charmander companion?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact KantoDex Market",
+      "headline": "Charmander Companion",
+      "subheadline": "Bring home a League Trainer Registry certified Charmander companion for $620, complete with a custom Poké Ball habitat kit and elemental care guide. Insured regional delivery gets your fire-type partner to you safely."
+    },
+    "price": 620,
+    "slots": {
+      "care_h3": "Elemental Care & Handling",
+      "delivery_h3": "Insured Regional Delivery",
+      "care_paragraph": "Your Charmander companion ships with a tailored elemental care guide covering optimal habitat warmth, hydration balance, and flame-tail wellness checks. Follow the included schedule for weekly health observations and habitat maintenance to keep your companion thriving through every growth stage.",
+      "intro_paragraph": "The Charmander companion is one of the most sought-after fire-type partners in our catalog, offered at a transparent price of $620. Every Charmander companion from KantoDex Market arrives with League Trainer Registry certification, a custom Poké Ball habitat kit tuned for flame retention, and a dedicated elemental care guide so first-time and veteran trainers alike can build a strong bond from day one.",
+      "certification_h3": "League Trainer Registry Certification",
+      "closing_paragraph": "KantoDex Market is a licensed e-commerce storefront committed to transparent tiered pricing, verified companion standards, and responsive client care. Browse our full catalog to compare fire, water, grass, electric, and dragon-type companions, or reach out to our team for personalized guidance before you commit.",
+      "delivery_paragraph": "Every Charmander companion order includes insured regional delivery in a climate-controlled travel habitat. You'll receive tracking updates from dispatch to arrival, and our client care team is available to coordinate a delivery window that works for you.",
+      "overview_paragraph": "Charmander companions are prized for their loyal temperament, steady growth path, and iconic flame tail that reflects their health and mood. At KantoDex Market, each Charmander companion is health-verified, registry-certified, and paired with handling documentation covering feeding routines, habitat temperature ranges, and early evolution milestones. Whether you're registering for your first League journey or expanding your roster, this fire-type companion delivers dependable energy and personality.",
+      "certification_paragraph": "Each Charmander companion comes fully certified with the League Trainer Registry, including official registration paperwork and a verified health record. This certification ensures your companion is battle-eligible and recognized across all sanctioned League events."
+    },
+    "excerpt": "Bring home a League Trainer Registry certified Charmander companion at a transparent $620 price point. Each order includes a custom Poké Ball habitat kit, a ded",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "League Trainer Registry Certified",
+        "description": "Every Charmander companion ships with official League Trainer Registry certification, verified health records, and full registration paperwork for sanctioned League participation."
+      },
+      {
+        "title": "Custom Poké Ball Habitat Kit",
+        "description": "Your $620 purchase includes a custom Poké Ball habitat kit engineered for fire-type comfort, with flame-retention lining and temperature-stable resting quarters."
+      },
+      {
+        "title": "Elemental Care Guide Included",
+        "description": "A dedicated fire-type elemental care guide covers feeding routines, habitat warmth ranges, hydration balance, and flame-tail wellness checks for every growth stage."
+      },
+      {
+        "title": "Insured Regional Delivery",
+        "description": "Your Charmander companion arrives via insured regional delivery in a climate-controlled travel habitat, with tracking updates and coordinated delivery windows."
+      }
+    ],
+    "inventory": 12,
+    "description": "Bring home a League Trainer Registry certified Charmander companion at a transparent $620 price point. Each order includes a custom Poké Ball habitat kit, a dedicated fire-type elemental care guide, and insured regional delivery in a climate-controlled travel habitat. Verified health records and official registration paperwork ensure your companion is ready for sanctioned League journeys from day one.",
+    "specifications": {
+      "Price": "$620 USD",
+      "Delivery": "Insured regional delivery in climate-controlled travel habitat",
+      "Care / Handling": "Fire-type habitat warmth ranges, hydration balance, and flame-tail wellness checks",
+      "Tier / Category": "Fire-Type Companion — Mid Tier",
+      "Included Accessories": "Custom Poké Ball habitat kit and elemental care guide",
+      "Registry / Certification": "League Trainer Registry Certified with verified health record"
+    },
+    "featuredImageUrl": "/assets/cpt/products-charmander-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-charmander-companion.jpg",
+  "seoMetadata": {
+    "h1": "Charmander Companion",
+    "firstH2": "Why Choose KantoDex Market for Charmander Companion",
+    "schemas": [
+      {
+        "sku": "CHARMANDER-COMPA-01",
+        "name": "Charmander Companion",
+        "@type": "Product",
+        "brand": {
+          "name": "KantoDex Market",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/charmander-companion",
+          "@type": "Offer",
+          "price": 620,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "Bring home a League Trainer Registry certified Charmander companion at a transparent $620 price point. Each order includes a custom Poké Ball habitat kit, a dedicated fire-type elemental care guide, and insured regional delivery in a climate-controlled travel habitat. Verified health records and official registration paperwork ensure your companion is ready for sanctioned League journeys from day one."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does a Charmander companion cost at KantoDex Market?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A Charmander companion is priced at $620 as part of our transparent tiered catalog. This price includes League Trainer Registry certification, a custom Poké Ball habitat kit, an elemental care guide, and insured regional delivery.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is included with my Charmander companion purchase?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each purchase includes the certified Charmander companion, official League Trainer Registry registration paperwork, a verified health record, a custom Poké Ball habitat kit, and a fire-type elemental care guide.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Is the Charmander companion suitable for first-time trainers?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes. Charmander companions are known for loyal, even temperaments, and the included elemental care guide walks new trainers through habitat setup, feeding routines, and early growth milestones step by step.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "How does delivery work for my Charmander companion?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "We ship every Charmander companion via insured regional delivery in a climate-controlled travel habitat. You'll receive tracking updates from dispatch to arrival, and our client care team can help coordinate your delivery window.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover charmander companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today."
+      }
+    ],
+    "metaTitle": "Charmander Companion by KantoDex Market — Overview |...",
+    "keywordDensity": 5.56,
+    "primaryKeyword": "charmander companion",
+    "metaDescription": "Discover charmander companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Learn more online today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-30T10:33:50.592Z"
+}
