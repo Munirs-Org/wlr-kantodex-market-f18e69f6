@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
 import {
   Card,
   CardContent,
@@ -21,21 +20,21 @@ type Companion = {
 const companions: Companion[] = [
   {
     slug: "pikachu-companion",
-    title: "Pikachu Companion",
+    title: "Pikachu",
     price: 490,
     image: "/assets/images/home__product-grid__product.png",
     alt: "Pikachu companion on clean cream studio backdrop",
   },
   {
     slug: "charmander-companion",
-    title: "Charmander Companion",
+    title: "Charmander",
     price: 620,
     image: "/assets/images/home__product-grid__product-2.png",
     alt: "Charmander companion on clean cream studio backdrop",
   },
   {
     slug: "bulbasaur-companion",
-    title: "Bulbasaur Companion",
+    title: "Bulbasaur",
     price: 540,
     image: "/assets/images/home__product-grid__product-3.png",
     alt: "Bulbasaur companion on clean cream studio backdrop",
@@ -77,13 +76,16 @@ export default function HomeCatalogFeatured() {
   }
 
   return (
-    <section className="bg-surface py-20 md:py-28">
+    <section className="bg-[#faf8f4] py-20 md:py-28">
       <div className="mx-auto w-full max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+          <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#55524c]">
+            The Companions
+          </p>
+          <h2 className="mt-2 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[#1a1917] md:text-4xl">
             Every companion, priced plainly
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+          <p className="mt-4 text-base leading-relaxed text-[#55524c]">
             Transparent tiered pricing on three of our most requested starters.
             Each one ships League Trainer Registry certified, habitat ready, and
             insured door to door.
@@ -94,7 +96,7 @@ export default function HomeCatalogFeatured() {
           {companions.map((item) => (
             <Card
               key={item.slug}
-              className="relative overflow-hidden rounded-xl border border-border bg-background transition-shadow hover:shadow-sm"
+              className="relative overflow-hidden rounded-xl border border-[#e2d9c9] bg-white transition-shadow hover:shadow-sm"
             >
               <Link
                 href={`/products/${item.slug}`}
@@ -102,18 +104,12 @@ export default function HomeCatalogFeatured() {
                 className="after:absolute after:inset-0"
               />
               <CardHeader>
-                <Badge
-                  variant="secondary"
-                  className="mb-1.5 inline-flex max-w-full truncate"
-                >
-                  LTR Certified
-                </Badge>
-                <CardTitle className="font-display text-xl font-semibold text-foreground">
+                <CardTitle className="font-[family-name:var(--font-display)] text-xl font-semibold text-[#1a1917]">
                   {item.title}
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-border bg-surface-alt">
+                <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-[#e2d9c9] bg-[#f2efe8]">
                   <img
                     src={item.image}
                     alt={item.alt}
@@ -122,7 +118,7 @@ export default function HomeCatalogFeatured() {
                     className="h-full w-full object-cover"
                   />
                 </div>
-                <p className="mt-4 font-display text-2xl font-semibold tabular-nums text-foreground">
+                <p className="mt-4 font-[family-name:var(--font-display)] text-2xl font-semibold tabular-nums text-[#1a1917]">
                   {formatPrice(item.price)}
                 </p>
               </CardContent>
@@ -131,14 +127,14 @@ export default function HomeCatalogFeatured() {
                   <button
                     type="button"
                     onClick={() => addToCart(item)}
-                    className="relative z-10 flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                    className="relative z-10 flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-[8px] bg-[#9a3412] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#9a3412]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412] focus-visible:ring-offset-2"
                   >
                     Add to Cart
                   </button>
                   <button
                     type="button"
                     onClick={() => reserve(item)}
-                    className="relative z-10 flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-md border border-border bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-surface-alt focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+                    className="relative z-10 flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-[8px] border border-[#dcd6ca] bg-white px-4 py-2 text-sm font-medium text-[#1a1917] transition-colors hover:bg-[#f2efe8] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412] focus-visible:ring-offset-2"
                   >
                     Reserve
                   </button>
@@ -151,9 +147,9 @@ export default function HomeCatalogFeatured() {
         <div className="mt-12 text-center">
           <Link
             href="/shop"
-            className="inline-flex items-center justify-center rounded-lg bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2"
+            className="inline-flex items-center justify-center rounded-[8px] bg-[#9a3412] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#9a3412]/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#9a3412] focus-visible:ring-offset-2"
           >
-            Browse the full roster
+            View all companions
           </Link>
         </div>
       </div>

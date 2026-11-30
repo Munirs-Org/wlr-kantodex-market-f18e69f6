@@ -1,25 +1,39 @@
-import HomeCareGrid from "./components/home-care-grid";
-import HomeCatalogFeatured from "./components/home-catalog-featured";
-import HomeDeliveryTimeline from "./components/home-delivery-timeline";
+import type { Metadata } from "next";
+import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
 import HomeHero from "./components/home-hero";
+import HomeCatalogFeatured from "./components/home-catalog-featured";
 import HomePriceRail from "./components/home-price-rail";
 import HomeSplitEditorial from "./components/home-split-editorial";
+import HomeCareGrid from "./components/home-care-grid";
+import HomeDeliveryTimeline from "./components/home-delivery-timeline";
 
-export const metadata = {
-  title: "Pokémon Companion E Commerce Store | KantoDex Market",
+const fraunces = Fraunces({ subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap", });
+
+const plusJakarta = Plus_Jakarta_Sans({ subsets: ["latin"],
+  variable: "--font-body",
+  display: "swap", });
+
+export const metadata: Metadata = {
+  title: "KantoDex Market — Certified Pokémon Companions",
   description:
-    "Discover pokémon companion e-commerce store with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Call us now.",
+    "Certified Pokémon companions at transparent tiered prices, each delivered with a habitat kit, elemental care guide, and insurance.",
 };
 
-export default function HomePage() {
+export default function Page() {
   return (
-    <>
-      <HomeHero />
-      <HomeCatalogFeatured />
-      <HomePriceRail />
-      <HomeSplitEditorial />
-      <HomeCareGrid />
-      <HomeDeliveryTimeline />
-    </>
+    <div
+      className={`${fraunces.variable} ${plusJakarta.variable} min-h-screen bg-[#faf8f4] font-[family-name:var(--font-body)] text-[#1a1917] antialiased`}
+    >
+      <div id="main">
+        <HomeHero />
+        <HomeCatalogFeatured />
+        <HomePriceRail />
+        <HomeSplitEditorial />
+        <HomeCareGrid />
+        <HomeDeliveryTimeline />
+      </div>
+      </div>
   );
 }
