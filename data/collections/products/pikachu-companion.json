@@ -1,0 +1,150 @@
+{
+  "id": "399e49a0-cd7f-4ba6-a6f9-74dd6012be45",
+  "title": "Pikachu Companion",
+  "slug": "pikachu-companion",
+  "primaryKeyword": "pikachu companion",
+  "categoryId": null,
+  "tags": [],
+  "content": {
+    "cta": {
+      "headline": "Reserve Your Pikachu Companion Today",
+      "buttonLink": "/contact",
+      "buttonText": "Contact Us",
+      "description": "Ready to welcome your pikachu companion? Contact our team to confirm availability, arrange insured delivery, and get your care guide started."
+    },
+    "sku": "PIKACHU-COMPANIO-01",
+    "faqs": [
+      {
+        "answer": "A pikachu companion is priced at $490, with all pricing transparently listed on our storefront — no hidden fees.",
+        "question": "How much does a pikachu companion cost?"
+      },
+      {
+        "answer": "Each purchase includes League Trainer Registry certification, a custom Poké Ball habitat kit, an electric-type care guide, and insured regional delivery.",
+        "question": "What is included with my pikachu companion purchase?"
+      },
+      {
+        "answer": "No formal license is required. Your pikachu companion's registration and certification paperwork are handled by KantoDex Market.",
+        "question": "Do I need to be a licensed trainer?"
+      },
+      {
+        "answer": "Yes — visit our /shop page to browse the full catalog, including Charmander, Eevee, Gengar, Dragonite, and more.",
+        "question": "Can I see other companion options before buying?"
+      }
+    ],
+    "hero": {
+      "ctaLink": "/contact",
+      "ctaText": "Contact Us",
+      "headline": "Pikachu Companion",
+      "subheadline": "Bring home your very own pikachu companion from KantoDex Market at $490. Every purchase includes League Trainer Registry certification and a custom Poké Ball habitat kit."
+    },
+    "price": 490,
+    "slots": {},
+    "excerpt": "The pikachu companion from KantoDex Market is a certified electric-type partner priced at a transparent $490. Each order includes League Trainer Registry certif",
+    "currency": "USD",
+    "features": [
+      {
+        "title": "League Trainer Registry Certification",
+        "description": "Each pikachu companion ships with official League Trainer Registry certification, verifying its identity, health, and registration status."
+      },
+      {
+        "title": "Custom Poké Ball Habitat Kit",
+        "description": "Your pikachu companion arrives with a custom habitat kit designed for electric-type comfort, rest, and play."
+      },
+      {
+        "title": "Elemental Care Guide",
+        "description": "Receive a dedicated electric-type care guide covering feeding routines, bonding tips, and daily handling best practices."
+      },
+      {
+        "title": "Insured Regional Delivery",
+        "description": "Every pikachu companion is transported with insured regional delivery, ensuring safe and secure arrival at your destination."
+      }
+    ],
+    "inventory": 12,
+    "description": "The pikachu companion from KantoDex Market is a certified electric-type partner priced at a transparent $490. Each order includes League Trainer Registry certification, a custom Poké Ball habitat kit, and a dedicated elemental care guide. Delivery is fully insured across our regional service area, guaranteeing safe arrival of your new companion.",
+    "specifications": {
+      "Tier": "Entry Tier — $490",
+      "Category": "Individual Pokémon Companion",
+      "Delivery": "Insured Regional Delivery",
+      "Certification": "League Trainer Registry",
+      "Care & Handling": "Electric-type Elemental Care Guide",
+      "Included Accessories": "Custom Poké Ball Habitat Kit"
+    },
+    "featuredImageUrl": "/assets/cpt/products-pikachu-companion.jpg"
+  },
+  "featuredImageUrl": "/assets/cpt/products-pikachu-companion.jpg",
+  "seoMetadata": {
+    "h1": "Pikachu Companion",
+    "firstH2": "Why Choose KantoDex Market for Pikachu Companion",
+    "schemas": [
+      {
+        "sku": "PIKACHU-COMPANIO-01",
+        "name": "Pikachu Companion",
+        "@type": "Product",
+        "brand": {
+          "name": "KantoDex Market",
+          "@type": "Brand"
+        },
+        "offers": {
+          "url": "https://wlr-kantodex-market-f18e69f6.vercel.app/products/pikachu-companion",
+          "@type": "Offer",
+          "price": 490,
+          "availability": "https://schema.org/InStock",
+          "priceCurrency": "USD"
+        },
+        "@context": "https://schema.org",
+        "description": "The pikachu companion from KantoDex Market is a certified electric-type partner priced at a transparent $490. Each order includes League Trainer Registry certification, a custom Poké Ball habitat kit, and a dedicated elemental care guide. Delivery is fully insured across our regional service area, guaranteeing safe arrival of your new companion."
+      },
+      {
+        "@type": "FAQPage",
+        "@context": "https://schema.org",
+        "mainEntity": [
+          {
+            "name": "How much does a pikachu companion cost?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "A pikachu companion is priced at $490, with all pricing transparently listed on our storefront — no hidden fees.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "What is included with my pikachu companion purchase?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Each purchase includes League Trainer Registry certification, a custom Poké Ball habitat kit, an electric-type care guide, and insured regional delivery.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Do I need to be a licensed trainer?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "No formal license is required. Your pikachu companion's registration and certification paperwork are handled by KantoDex Market.",
+              "@type": "Answer"
+            }
+          },
+          {
+            "name": "Can I see other companion options before buying?",
+            "@type": "Question",
+            "acceptedAnswer": {
+              "text": "Yes — visit our /shop page to browse the full catalog, including Charmander, Eevee, Gengar, Dragonite, and more.",
+              "@type": "Answer"
+            }
+          }
+        ]
+      },
+      {
+        "url": "https://wlr-kantodex-market-f18e69f6.vercel.app",
+        "name": "KantoDex Market",
+        "@type": "LocalBusiness",
+        "@context": "https://schema.org",
+        "description": "Discover pikachu companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today."
+      }
+    ],
+    "metaTitle": "KantoDex Market: Pikachu Companion (Official Site) |...",
+    "keywordDensity": 7.51,
+    "primaryKeyword": "pikachu companion",
+    "metaDescription": "Discover pikachu companion with KantoDex Market. Featuring verified standards, dedicated quality, and client care. Explore more details today.",
+    "focusKeywordInSlug": true
+  },
+  "updatedAt": "2026-11-30T00:29:52.129Z"
+}
