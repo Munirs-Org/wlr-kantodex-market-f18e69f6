@@ -1,120 +1,93 @@
-import Link from "next/link";
-import { ArrowRight } from "lucide-react";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
-import { Badge } from "@/components/ui/badge";
+import { Flame, Droplets, Leaf } from "lucide-react";
 
-type Guide = {
-  element: string;
-  title: string;
-  description: string;
-  image: string;
-  alt: string;
-  href: string;
-};
-
-const guides: Guide[] = [
+const guides = [
   {
     element: "Fire",
-    title: "Fire companions",
-    description:
-      "Warm hearth setups, ember-safe habitats, and feeding rhythms for Charmander-class companions.",
+    icon: Flame,
+    badgeClass: "bg-[#fde8dd] text-[#9a3412]",
     image: "/assets/images/home__features-2__card-image.png",
-    alt: "Warm hearth flame close-up, amber tones",
-    href: "/shop",
+    alt: "Warm fire flames representing Fire element care",
+    copy: "Fire companions thrive on warmth and routine. Each care guide covers habitat temperature, feeding rhythm, and safe handling.",
   },
   {
     element: "Water",
-    title: "Water companions",
-    description:
-      "Humidity control, clean-water basins, and gentle handling for Squirtle-class companions.",
+    icon: Droplets,
+    badgeClass: "bg-[#e3edf5] text-[#1a1917]",
     image: "/assets/images/home__features-2__card-image-2.png",
-    alt: "Water droplet rippling on blue surface",
-    href: "/shop",
+    alt: "Water droplet rippling across a clear surface representing Water element care",
+    copy: "Water companions need clean, calm surroundings. Each care guide covers humidity, hydration, and tank setup.",
   },
   {
     element: "Grass",
-    title: "Grass companions",
-    description:
-      "Sunlit foliage, soil-rich enclosures, and daily light cycles for Bulbasaur-class companions.",
+    icon: Leaf,
+    badgeClass: "bg-[#e6f0e2] text-[#1a1917]",
     image: "/assets/images/home__features-2__card-image-3.png",
-    alt: "Bulbasaur in lush green grass, natural light",
-    href: "/shop",
+    alt: "Bulbasaur resting in green grass representing Grass element care",
+    copy: "Grass companions flourish with light and greenery. Each care guide covers daylight cycles, planting, and grooming.",
   },
 ];
 
 export default function HomeCareGrid() {
   return (
-    <section className="w-full bg-background py-20 md:py-28">
+    <section
+      id="care-guides"
+      className="w-full bg-[var(--background)] py-20 md:py-28"
+      style={{ scrollMarginTop: "96px" }}
+    >
       <div className="mx-auto w-full max-w-6xl px-6">
         <div className="max-w-2xl">
-          <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9a3412]">
+            Elemental Care
+          </p>
+          <h2 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-semibold leading-tight tracking-tight text-[#1a1917] md:text-4xl">
             Care guides by element
           </h2>
-          <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-            Every companion ships with a habitat kit and an elemental care
-            guide written by our trainers, so the first week at home feels
-            familiar.
+          <p className="mt-4 text-base leading-relaxed text-[#55524c]">
+            Every companion arrives with an elemental care guide written for
+            its type, so day one at home feels settled.
           </p>
         </div>
 
         <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
-          {guides.map((guide) => (
-            <Card
-              key={guide.element}
-              className="relative overflow-hidden rounded-xl border border-border bg-surface pt-0"
-            >
-              <Link
-                href={guide.href}
-                aria-label={`Read the ${guide.element} care guide`}
-                className="after:absolute after:inset-0 after:z-0"
-              />
-              <div className="relative h-44 w-full overflow-hidden">
-                <img
-                  src={guide.image}
-                  alt={guide.alt}
-                  loading="eager"
-                  decoding="sync"
-                  className="h-full w-full object-cover"
-                />
-              </div>
-              <CardHeader>
-                <Badge
-                  variant="secondary"
-                  className="mb-1.5 inline-flex max-w-full w-fit truncate rounded-md bg-surface-alt text-foreground"
-                >
-                  {guide.element}
-                </Badge>
-                <CardTitle className="font-display text-xl text-foreground">
-                  {guide.title}
-                </CardTitle>
-                <CardDescription className="text-sm leading-relaxed text-muted-foreground">
-                  {guide.description}
-                </CardDescription>
-              </CardHeader>
-              <CardContent>
-                <span className="relative z-10 inline-flex items-center gap-1.5 text-sm font-medium text-primary">
-                  Read the guide
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </span>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-
-        <div className="mt-12">
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 rounded-md bg-primary px-5 py-2.5 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
-          >
-            Talk to our concierge
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </Link>
+          {guides.map((guide) => {
+            const Icon = guide.icon;
+            return (
+              <article
+                key={guide.element}
+                className="overflow-hidden rounded-xl border border-[#e2d9c9] bg-[#faf8f4]"
+              >
+                <div className="aspect-[16/10] w-full overflow-hidden bg-[#f1ece2]">
+                  <img
+                    src={guide.image}
+                    alt={guide.alt}
+                    loading="eager"
+                    decoding="sync"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <div className="p-6">
+                  <div className="flex items-center gap-2">
+                    <Icon
+                      className="h-4 w-4 text-[#9a3412]"
+                      strokeWidth={2}
+                      aria-hidden="true"
+                    />
+                    <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-[#1a1917]">
+                      {guide.element}
+                    </h3>
+                  </div>
+                  <p className="mt-3 text-sm leading-relaxed text-[#55524c]">
+                    {guide.copy}
+                  </p>
+                  <span
+                    className={`mt-4 inline-flex rounded-full px-3 py-1 text-xs font-semibold ${guide.badgeClass}`}
+                  >
+                    {guide.element}
+                  </span>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

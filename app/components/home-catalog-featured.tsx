@@ -13,6 +13,7 @@ import {
 type Companion = {
   slug: string;
   title: string;
+  tier: string;
   price: number;
   image: string;
   alt: string;
@@ -21,21 +22,24 @@ type Companion = {
 const companions: Companion[] = [
   {
     slug: "pikachu-companion",
-    title: "Pikachu Companion",
+    title: "Pikachu",
+    tier: "Starter",
     price: 490,
     image: "/assets/images/home__product-grid__product.png",
     alt: "Pikachu companion on clean cream studio backdrop",
   },
   {
     slug: "charmander-companion",
-    title: "Charmander Companion",
+    title: "Charmander",
+    tier: "Field",
     price: 620,
     image: "/assets/images/home__product-grid__product-2.png",
     alt: "Charmander companion on clean cream studio backdrop",
   },
   {
     slug: "bulbasaur-companion",
-    title: "Bulbasaur Companion",
+    title: "Bulbasaur",
+    tier: "Starter",
     price: 540,
     image: "/assets/images/home__product-grid__product-3.png",
     alt: "Bulbasaur companion on clean cream studio backdrop",
@@ -48,13 +52,16 @@ function formatPrice(value: number) {
 
 export default function HomeCatalogFeatured() {
   return (
-    <section className="w-full bg-surface py-20 md:py-28">
+    <section className="w-full bg-[var(--surface)] py-20 md:py-28">
       <div className="mx-auto w-full max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[var(--primary)]">
+            The Companions
+          </p>
+          <h2 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-[var(--foreground)] md:text-4xl">
             Every companion, priced plainly
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+          <p className="mt-4 text-base leading-relaxed text-[#55524c]">
             Transparent tiered pricing on every companion in the roster, each
             arriving League Trainer Registry certified with its habitat kit and
             elemental care guide.
@@ -65,40 +72,51 @@ export default function HomeCatalogFeatured() {
           {companions.map((item) => (
             <Card
               key={item.slug}
-              className="relative overflow-hidden rounded-xl border border-border bg-background"
+              className="relative overflow-hidden rounded-xl border border-[#e2d9c9] bg-[#faf8f4]"
             >
-              <CardHeader className="pb-3">
-                <Badge
-                  variant="secondary"
-                  className="mb-1.5 inline-flex max-w-full w-fit truncate"
-                >
-                  LTR Certified
-                </Badge>
+              <CardContent className="p-0">
                 <Link
                   href={`/products/${item.slug}`}
+                  aria-label={`View ${item.title}`}
                   className="after:absolute after:inset-0"
                 >
-                  <h3 className="font-display text-xl font-semibold text-foreground">
-                    {item.title}
-                  </h3>
+                  <div className="aspect-[4/3] w-full overflow-hidden bg-[#f1ece2]">
+                    <img
+                      src={item.image}
+                      alt={item.alt}
+                      loading="eager"
+                      decoding="sync"
+                      className="h-full w-full object-cover"
+                    />
+                  </div>
                 </Link>
-              </CardHeader>
-              <CardContent className="pb-4">
-                <div className="aspect-[4/3] w-full overflow-hidden rounded-lg border border-border bg-surface-alt">
-                  <img
-                    src={item.image}
-                    alt={item.alt}
-                    loading="eager"
-                    decoding="sync"
-                    className="h-full w-full object-cover"
-                  />
+                <div className="p-5">
+                  <div className="flex items-start justify-between gap-3">
+                    <h3 className="font-[family-name:var(--font-display)] text-xl font-semibold text-[#1a1917]">
+                      {item.title}
+                    </h3>
+                    <p className="text-xl font-semibold tabular-nums text-[#1a1917]">
+                      {formatPrice(item.price)}
+                    </p>
+                  </div>
+                  <div className="mt-2 flex flex-wrap items-center gap-2">
+                    <Badge
+                      variant="secondary"
+                      className="inline-flex max-w-full truncate rounded-full bg-[#1a1917] px-2.5 py-0.5 text-[11px] font-semibold text-[#faf8f4]"
+                    >
+                      Certified
+                    </Badge>
+                    <Badge
+                      variant="outline"
+                      className="inline-flex max-w-full truncate rounded-full border border-[#e2d9c9] bg-[#f1ece2] px-2.5 py-0.5 text-[11px] font-semibold text-[#55524c]"
+                    >
+                      {item.tier}
+                    </Badge>
+                  </div>
                 </div>
-                <p className="mt-4 text-2xl font-semibold tabular-nums text-foreground">
-                  {formatPrice(item.price)}
-                </p>
               </CardContent>
-              <CardFooter className="relative z-10">
-                <div className="flex w-full flex-wrap gap-2">
+              <CardFooter className="relative z-10 px-5 pb-5">
+                <div className="grid w-full grid-cols-2 gap-3">
                   <button
                     type="button"
                     data-action="add-to-cart"
@@ -114,7 +132,7 @@ export default function HomeCatalogFeatured() {
                       };
                       window.dispatchEvent(new CustomEvent("wlr:cart-add", { detail }));
                     }}
-                    className="flex-1 min-w-[110px] whitespace-nowrap shrink-0 rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+                    className="whitespace-nowrap rounded-[8px] bg-[var(--primary)] px-4 py-2 text-sm font-semibold text-[var(--primary-foreground)] transition-colors hover:bg-[#7c2a0e] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary)]"
                   >
                     Add to Cart
                   </button>
@@ -134,7 +152,7 @@ export default function HomeCatalogFeatured() {
                         })
                       )
                     }
-                    className="flex-1 min-w-[110px] whitespace-nowrap shrink-0 border border-border bg-background text-foreground"
+                    className="whitespace-nowrap rounded-[8px] border border-[#e2d9c9] bg-[#faf8f4] text-[#1a1917]"
                   >
                     Reserve
                   </Button>
@@ -145,7 +163,10 @@ export default function HomeCatalogFeatured() {
         </div>
 
         <div className="mt-12 text-center">
-          <Button asChild className="bg-primary text-primary-foreground">
+          <Button
+            asChild
+            className="rounded-[8px] bg-[var(--primary)] text-[var(--primary-foreground)]"
+          >
             <Link href="/shop">Browse the full roster</Link>
           </Button>
         </div>

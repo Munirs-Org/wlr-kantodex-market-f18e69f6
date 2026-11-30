@@ -1,85 +1,72 @@
-import Link from "next/link";
-import { Badge } from "@/components/ui/badge";
-import { PackageCheck, Truck, Home } from "lucide-react";
+import { ClipboardList, Truck, PackageCheck } from "lucide-react";
 
 const steps = [
   {
-    icon: PackageCheck,
-    step: "Step 1",
+    icon: ClipboardList,
     title: "Order Placed",
-    body: "Choose your companion and we confirm the match, review the care plan together, and reserve your delivery window.",
+    copy: "From the moment your order is placed, your companion is prepared for travel at every step.",
   },
   {
     icon: Truck,
-    step: "Step 2",
     title: "Insured Transit",
-    body: "Your companion travels in a climate-controlled carrier with full insurance coverage and live status updates.",
+    copy: "Climate-safe carriers and insured regional transit keep your companion comfortable on the road.",
   },
   {
-    icon: Home,
-    step: "Step 3",
+    icon: PackageCheck,
     title: "Arrival with Habitat Kit",
-    body: "We hand off your companion with its custom Poké Ball habitat kit, elemental care guide, and registry certificate.",
+    copy: "Your companion arrives with its custom Poké Ball habitat kit, certificate, and care guide.",
   },
 ];
 
 export default function HomeDeliveryTimeline() {
   return (
     <section
-      id="home-delivery-timeline"
-      data-region="home-delivery-timeline"
-      className="w-full bg-[var(--accent)] py-20 md:py-28"
+      id="delivery"
+      className="w-full bg-[#f2efe8] py-20 md:py-28"
+      style={{ scrollMarginTop: "96px" }}
     >
-      <div className="mx-auto w-full max-w-6xl px-6 md:px-8">
+      <div className="mx-auto w-full max-w-6xl px-6">
         <div className="mx-auto max-w-2xl text-center">
-          <Badge
-            variant="secondary"
-            className="mb-4 inline-flex max-w-full truncate border-white/30 bg-white/15 text-white"
-          >
-            Insured regional delivery
-          </Badge>
-          <h2 className="font-[family-name:var(--font-display)] text-3xl font-semibold tracking-tight text-white md:text-4xl">
+          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9a3412]">
+            Insured Delivery
+          </p>
+          <h2 className="mt-3 font-[family-name:var(--font-display)] text-3xl font-semibold leading-tight tracking-tight text-[#1a1917] md:text-4xl">
             From our care to your door
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-white/90">
-            Every delivery follows the same careful three-step journey, so your
-            companion arrives calm, certified, and habitat-ready.
-          </p>
         </div>
 
-        <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
-          {steps.map((step) => {
+        <ol className="mt-12 grid grid-cols-1 gap-10 md:grid-cols-3">
+          {steps.map((step, index) => {
             const Icon = step.icon;
             return (
-              <div
-                key={step.title}
-                className="overflow-hidden rounded-[12px] border border-white/20 bg-white/10 p-6 backdrop-blur-sm"
-              >
-                <span className="mb-4 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white">
-                  <Icon className="h-5 w-5" aria-hidden="true" />
-                </span>
-                <p className="text-xs font-semibold uppercase tracking-widest text-white/80">
-                  {step.step}
-                </p>
-                <h3 className="mt-1.5 font-[family-name:var(--font-display)] text-xl font-semibold text-white">
+              <li key={step.title} className="flex flex-col items-center text-center">
+                <div className="flex w-full items-center justify-center gap-4">
+                  <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#1a1917]">
+                    <Icon className="h-5 w-5 text-[#faf8f4]" aria-hidden="true" />
+                  </span>
+                  {index < steps.length - 1 && (
+                    <span
+                      aria-hidden="true"
+                      className="hidden h-px w-full max-w-[120px] bg-[#dcd6ca] md:block"
+                    />
+                  )}
+                </div>
+                <h3 className="mt-5 text-lg font-semibold text-[#1a1917]">
                   {step.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/90">
-                  {step.body}
+                <p className="mt-2 max-w-[32ch] text-sm leading-relaxed text-[#55524c]">
+                  {step.copy}
                 </p>
-              </div>
+              </li>
             );
           })}
-        </div>
+        </ol>
 
-        <div className="mt-12 flex justify-center">
-          <Link
-            href="/shop"
-            className="inline-flex items-center justify-center whitespace-nowrap rounded-[8px] bg-white px-6 py-3 text-sm font-semibold text-[var(--accent)] transition-colors hover:bg-white/90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-          >
-            Start your order
-          </Link>
-        </div>
+        <p className="mt-14 border-t border-[#dcd6ca] pt-8 text-center text-sm font-medium text-[#1a1917]">
+          League Trainer Registry certification with every companion | Custom
+          Poké Ball habitat kit included | Insured regional delivery on all
+          orders
+        </p>
       </div>
     </section>
   );
