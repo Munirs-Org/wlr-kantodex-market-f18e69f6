@@ -11,6 +11,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { ShieldCheck } from "lucide-react";
 
 type Companion = {
   slug: string;
@@ -25,7 +26,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "pikachu-companion",
     name: "Pikachu Companion",
-    tier: "Starter Tier",
+    tier: "Starter",
     price: 490,
     image: "/assets/images/home__product-grid__product.png",
     alt: "Pikachu companion studio portrait on warm cream backdrop",
@@ -33,7 +34,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "charmander-companion",
     name: "Charmander Companion",
-    tier: "Starter Tier",
+    tier: "Starter",
     price: 620,
     image: "/assets/images/home__product-grid__product-2.png",
     alt: "Charmander companion studio portrait on warm cream backdrop",
@@ -41,7 +42,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "bulbasaur-companion",
     name: "Bulbasaur Companion",
-    tier: "Starter Tier",
+    tier: "Starter",
     price: 540,
     image: "/assets/images/home__product-grid__product-3.png",
     alt: "Bulbasaur companion studio portrait on warm cream backdrop",
@@ -49,7 +50,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "squirtle-companion",
     name: "Squirtle Companion",
-    tier: "Starter Tier",
+    tier: "Field",
     price: 560,
     image: "/assets/images/home__product-grid-2__product.png",
     alt: "Squirtle companion studio portrait on warm cream backdrop",
@@ -57,7 +58,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "eevee-companion",
     name: "Eevee Companion",
-    tier: "Advanced Tier",
+    tier: "Field",
     price: 680,
     image: "/assets/images/home__product-grid-2__product-2.png",
     alt: "Eevee companion studio portrait on warm cream backdrop",
@@ -65,7 +66,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "gengar-companion",
     name: "Gengar Companion",
-    tier: "Advanced Tier",
+    tier: "Mystic",
     price: 1380,
     image: "/assets/images/home__product-grid-2__product-3.png",
     alt: "Gengar companion studio portrait on warm cream backdrop",
@@ -73,7 +74,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "gyarados-companion",
     name: "Gyarados Companion",
-    tier: "Elite Tier",
+    tier: "Mystic",
     price: 1890,
     image: "/assets/images/home__product-grid-2__product-4.png",
     alt: "Gyarados companion studio portrait on warm cream backdrop",
@@ -81,7 +82,7 @@ const COMPANIONS: Companion[] = [
   {
     slug: "dragonite-companion",
     name: "Dragonite Companion",
-    tier: "Elite Tier",
+    tier: "Legendary",
     price: 2450,
     image: "/assets/images/home__product-grid-2__product-5.png",
     alt: "Dragonite companion studio portrait on warm cream backdrop",
@@ -108,28 +109,13 @@ export default function ShopCatalogGrid() {
     return list;
   }, [sort]);
 
-  function addToCart(item: Companion) {
-    window.dispatchEvent(
-      new CustomEvent("wlr:cart-add", {
-        detail: {
-          slug: item.slug,
-          title: item.name,
-          price: item.price,
-          currency: "USD",
-          image: item.image,
-          quantity: 1,
-        },
-      })
-    );
-  }
-
   return (
     <section id="shop-catalog" className="w-full bg-surface py-20 md:py-28">
       <div className="mx-auto w-full max-w-6xl px-6 md:px-8">
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <h2 className="font-display text-3xl font-semibold tracking-tight text-foreground md:text-4xl">
-              Shop Pokémon Companion
+              Every companion, priced plainly
             </h2>
             <p className="mt-3 text-base leading-relaxed text-muted-foreground">
               Eight certified companions, each priced plainly with League
@@ -182,9 +168,9 @@ export default function ShopCatalogGrid() {
                 <div className="mb-1.5 flex max-w-full">
                   <Badge
                     variant="secondary"
-                    className="inline-flex max-w-full truncate"
+                    className="max-w-full truncate rounded-full border border-border bg-surface-alt px-2.5 py-0.5 text-xs font-medium text-muted-foreground"
                   >
-                    {item.tier}
+                    {item.tier} Tier
                   </Badge>
                 </div>
                 <CardTitle className="font-display text-lg font-semibold text-foreground">
@@ -192,30 +178,27 @@ export default function ShopCatalogGrid() {
                 </CardTitle>
               </CardHeader>
               <CardContent className="px-4 pb-4">
-                <p className="text-2xl font-semibold tabular-nums text-foreground">
+                <p className="font-display text-xl font-semibold tabular-nums text-foreground">
                   ${item.price.toLocaleString("en-US")}
                 </p>
-                <p className="mt-1 text-xs text-muted-foreground">
+                <p className="mt-1 flex items-center gap-1.5 text-xs text-muted-foreground">
+                  <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
                   League Trainer Registry certified
                 </p>
               </CardContent>
-              <CardFooter className="px-4 pb-4">
-                <div className="relative z-10 flex w-full flex-wrap gap-2">
-                  <Button
-                    type="button"
-                    onClick={() => addToCart(item)}
-                    className="min-w-[110px] flex-1 whitespace-nowrap bg-primary text-primary-foreground"
+              <CardFooter className="relative z-10 px-4 pb-4">
+                <Button
+                  asChild
+                  className="w-full whitespace-nowrap"
+                  onClick={undefined}
+                >
+                  <Link
+                    href={`/products/${item.slug}`}
+                    aria-label={`Reserve ${item.name}`}
                   >
-                    Add to Cart
-                  </Button>
-                  <Button
-                    asChild
-                    variant="outline"
-                    className="min-w-[110px] flex-1 whitespace-nowrap border border-primary text-primary"
-                  >
-                    <Link href="/contact">Reserve</Link>
-                  </Button>
-                </div>
+                    Reserve companion
+                  </Link>
+                </Button>
               </CardFooter>
             </Card>
           ))}

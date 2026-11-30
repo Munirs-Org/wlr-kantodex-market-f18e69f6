@@ -19,7 +19,7 @@ const guides = [
     element: "Water",
     title: "Water care",
     copy: "Filtered aquatic habitats, balanced humidity, and clean-water schedules keep water companions thriving in your home.",
-    image: "/assets/images/home__features-2__card-image.png",
+    image: "/assets/images/home__features-2__card-image-3.png",
     alt: "Water element care guide",
   },
 ];
@@ -43,7 +43,7 @@ export default function ShopCareGuides() {
               key={guide.element}
               className="group relative overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--background)]"
             >
-              <div className="relative aspect-[16/10] w-full overflow-hidden">
+              <div className="relative aspect-[16/10] w-full overflow-hidden bg-[var(--surface)]">
                 <img
                   src={guide.image}
                   alt={guide.alt}
